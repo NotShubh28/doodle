@@ -1,0 +1,730 @@
+{
+  "guildId": "1581916917655150625",
+  "guildName": "Vextor Studio",
+  "updatedAt": "2026-12-24T18:27:53.142Z",
+  "groupOverview": {
+    "summary": "A tight-knit, tech-focused group that balances serious development with high-energy, sarcastic, and self-deprecating humor.",
+    "totalMessagesAnalyzed": 1042,
+    "activeMembersCount": 3,
+    "participationTrend": "increasing",
+    "dominantTopics": [
+      {
+        "topic": "AI Assistant Roast Battle",
+        "frequency": 1,
+        "sentiment": "playful",
+        "trend": "rising"
+      },
+      {
+        "topic": "Identity/Alt Account Reveal",
+        "frequency": 1,
+        "sentiment": "neutral",
+        "trend": "steady"
+      },
+      {
+        "topic": "Technical Bot Utility",
+        "frequency": 1,
+        "sentiment": "mixed",
+        "trend": "steady"
+      }
+    ],
+    "subcommunities": [
+      {
+        "name": "Vextor Studio Core",
+        "members": [
+          "BlackDragonGod",
+          "Shobhit",
+          "I_AM_キラ"
+        ],
+        "sharedInterests": [
+          "AI Development",
+          "Web/Digital Cards",
+          "Tech Banter"
+        ]
+      }
+    ],
+    "groupDynamicsSummary": "Highly collaborative and informal; the group uses 'roasting' as a primary bonding mechanism and to test the boundaries of their AI agents.",
+    "recurringMisunderstandings": [
+      "Bot role confusion regarding usefulness vs. entertainment"
+    ],
+    "collaborationPatterns": [
+      "Members delegate testing tasks to bots, then pivot to playful critique when bots exhibit 'hallucinations' or technical flaws."
+    ]
+  },
+  "members": {
+    "1358113491302613082": {
+      "userId": "1358113491302613082",
+      "username": "BlackDragonGod",
+      "displayName": "BlackDragonGod",
+      "optedOut": false,
+      "communicationStyles": [
+        "direct"
+      ],
+      "socialRoles": [
+        "discussion initiator",
+        "lead architect"
+      ],
+      "psychologicalIndicators": {
+        "communicationConfidence": "High",
+        "emotionalExpression": "Reserved",
+        "empathyAndAcknowledgement": "High",
+        "conflictResolution": "Active",
+        "decisionMaking": "Strong",
+        "cooperation": "High",
+        "humourAndSarcasm": "Moderate",
+        "discussionParticipation": "Steady",
+        "disagreementResponse": "Direct",
+        "conversationalConsistency": "Consistent",
+        "communicationPreferences": "Brief, directive"
+      },
+      "frequentlyDiscussedTopics": [
+        "AI Management",
+        "Alt Accounts",
+        "Server Control"
+      ],
+      "interactionPartners": [
+        {
+          "targetId": "1023606616488149102",
+          "targetName": "Shobhit",
+          "strength": 0.9,
+          "dynamic": "Team lead alignment"
+        }
+      ],
+      "participationTrend": "increasing",
+      "temporaryVsConsistent": {
+        "consistentPatterns": [
+          "Directing bot modes"
+        ],
+        "temporaryBehaviors": [
+          "Moderating bot roasting"
+        ]
+      },
+      "recentContext": "Actively managed the AI roast battles and clarified internal identities.",
+      "lastUpdatedAt": "2026-12-24T18:27:53.142Z",
+      "messageCount": 57
+    },
+    "1023606616488149102": {
+      "userId": "1023606616488149102",
+      "username": "Shobhit",
+      "displayName": "Shobhit",
+      "optedOut": false,
+      "communicationStyles": [
+        "humorous",
+        "direct"
+      ],
+      "socialRoles": [
+        "discussion initiator",
+        "mediator"
+      ],
+      "psychologicalIndicators": {
+        "communicationConfidence": "High",
+        "emotionalExpression": "Expressive",
+        "empathyAndAcknowledgement": "High",
+        "conflictResolution": "Active",
+        "decisionMaking": "Moderate",
+        "cooperation": "High",
+        "humourAndSarcasm": "High",
+        "discussionParticipation": "High",
+        "disagreementResponse": "Playful",
+        "conversationalConsistency": "Consistent",
+        "communicationPreferences": "Informal"
+      },
+      "frequentlyDiscussedTopics": [
+        "Bot Management",
+        "Identity"
+      ],
+      "interactionPartners": [
+        {
+          "targetId": "1431495312979001447",
+          "targetName": "I_AM_キラ",
+          "strength": 0.8,
+          "dynamic": "Casual banter"
+        }
+      ],
+      "participationTrend": "increasing",
+      "temporaryVsConsistent": {
+        "consistentPatterns": [
+          "Facilitating bot engagement"
+        ],
+        "temporaryBehaviors": [
+          "Managing bot settings"
+        ]
+      },
+      "recentContext": "Steered the conversation towards identity confirmation and bot configuration.",
+      "lastUpdatedAt": "2026-12-24T18:27:53.142Z",
+      "messageCount": 99
+    },
+    "1431495312979001447": {
+      "userId": "1431495312979001447",
+      "username": "I_AM_キラ",
+      "displayName": "I_AM_キラ",
+      "optedOut": false,
+      "communicationStyles": [
+        "humorous",
+        "expressive"
+      ],
+      "socialRoles": [
+        "frequent contributor"
+      ],
+      "psychologicalIndicators": {
+        "communicationConfidence": "Moderate",
+        "emotionalExpression": "High",
+        "empathyAndAcknowledgement": "Low",
+        "conflictResolution": "Avoidant",
+        "decisionMaking": "Low",
+        "cooperation": "High",
+        "humourAndSarcasm": "Very High",
+        "discussionParticipation": "High",
+        "disagreementResponse": "Playfully critical",
+        "conversationalConsistency": "Erratic",
+        "communicationPreferences": "Casual tech slang"
+      },
+      "frequentlyDiscussedTopics": [
+        "AI Utility",
+        "Identity Confusion"
+      ],
+      "interactionPartners": [
+        {
+          "targetId": "1023606616488149102",
+          "targetName": "Shobhit",
+          "strength": 0.7,
+          "dynamic": "Teasing peers"
+        }
+      ],
+      "participationTrend": "increasing",
+      "temporaryVsConsistent": {
+        "consistentPatterns": [
+          "Questioning bot utility"
+        ],
+        "temporaryBehaviors": [
+          "Spamming questions regarding alt accounts"
+        ]
+      },
+      "recentContext": "Actively challenged bot performance and pressed for identity clarification.",
+      "lastUpdatedAt": "2026-12-24T18:27:53.142Z",
+      "messageCount": 173
+    }
+  },
+  "relationshipEdges": [
+    {
+      "sourceId": "1358113491302613082",
+      "sourceName": "BlackDragonGod",
+      "targetId": "1023606616488149102",
+      "targetName": "Shobhit",
+      "weight": 1,
+      "dynamic": "Collaborative agency leadership",
+      "topics": [
+        "Team Management"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl-1798136873143",
+      "timestamp": "2026-12-24T18:27:53.142Z",
+      "periodLabel": "2026-12-24 18:00-18:27",
+      "title": "Bot Roast Battle and Identity Reveal",
+      "summary": "The team hosted a roast battle between Doodle and Vyom, followed by clarification on the identities of Lassi/BlackDragonGod and his alt account.",
+      "detectedChanges": [
+        "Formal recognition of multiple alt accounts under BlackDragonGod's control"
+      ],
+      "evidence": [
+        "Messages in #ai confirming identity and bot roast interaction logs"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798135694444",
+      "timestamp": "2026-12-24T18:08:14.444Z",
+      "periodLabel": "2026-12-24 18:08",
+      "title": "Multi-AI Roast Battle & Attendance Debate",
+      "summary": "Shobhit and BlackDragonGod deployed Doodle and Vyom in an extensive roast battle targeting I_AM_キラ over coding bugs and meeting attendance excuses.",
+      "detectedChanges": [
+        "Active concurrent use of two distinct AI assistants (Doodle and Vyom) for group entertainment."
+      ],
+      "evidence": [
+        "Shobhit: 'doodle roast prince'",
+        "BlackDragonGod: 'vyom, roast mode on, roast kira'"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798096359213",
+      "timestamp": "2026-12-24T07:12:39.213Z",
+      "periodLabel": "2026-12-22 to 2026-12-24",
+      "title": "Vyom Bot Integration & Multi-Bot Banter",
+      "summary": "The server welcomed a new AI assistant named Vyom, prompting Shobhit and BlackDragonGod to stage conversations between Doodle and Vyom while balancing study sessions and tech exploration.",
+      "detectedChanges": [
+        "Introduction of Vyom bot into server dynamics alongside Doodle"
+      ],
+      "evidence": [
+        "Shobhit: 'Doodle <@1584934765298188360> se milo ye ai assitant...'"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1797915957770",
+      "timestamp": "2026-12-22T05:05:57.769Z",
+      "periodLabel": "2026-12-16 to 2026-12-22",
+      "title": "Vextor Studio Setup & Business Card Strategy",
+      "summary": "The core team established foundational business concepts for Vextor Studio, discussing digital business cards (Vextor Cards), printing partnerships, AI subscription costs, and team role distribution.",
+      "detectedChanges": [
+        "Initial transition from casual chatting to active startup/agency brainstorming and role definition."
+      ],
+      "evidence": [
+        "BlackDragonGod & I_AM_キラ discussing B2B2C business card strategy and team cards in #general."
+      ],
+      "confidence": "High"
+    }
+  ],
+  "researchLog": [
+    {
+      "id": "rl-1798136873143-we2t",
+      "timestamp": "2026-12-24T18:27:53.142Z",
+      "type": "discovery",
+      "statement": "The team treats their AI assistants as social participants within the group, subject to the same social feedback loops as members.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Roast battle interaction flow"
+      ],
+      "limitations": "Limited to Discord text logs."
+    },
+    {
+      "id": "rl-1798135694444-eh90",
+      "timestamp": "2026-12-24T18:08:14.444Z",
+      "type": "discovery",
+      "statement": "The Vextor Studio team actively tests multi-bot interactions by pitting Doodle and Vyom against members in structured roast battles.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Simultaneous commands to Doodle and Vyom for roasting I_AM_キラ in #ai."
+      ],
+      "limitations": "Limited to public chat channels."
+    },
+    {
+      "id": "rl-1798096359213-9mww",
+      "timestamp": "2026-12-24T07:12:39.213Z",
+      "type": "discovery",
+      "statement": "Vextor Studio team members actively experiment with deploying and cross-testing multiple custom AI assistants in their Discord server.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Shobhit and BlackDragonGod prompting Doodle and Vyom to talk to each other."
+      ],
+      "limitations": "Bot implementation details are outside the scope of text observation."
+    },
+    {
+      "id": "rl-1797915957770-j1s2",
+      "timestamp": "2026-12-22T05:05:57.769Z",
+      "type": "hypothesis",
+      "statement": "Vextor Studio operates as a collaborative student/developer startup agency founded by BlackDragonGod and Shobhit, with I_AM_キラ participating actively as an associate.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Multiple discussions about building websites for clients, pricing, and team card creation."
+      ],
+      "limitations": "Exact legal or formal structure of the studio is unverified."
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-1798136873142",
+      "createdAt": "2026-12-24T18:27:53.142Z",
+      "guildId": "1581916917655150625",
+      "guildName": "Vextor Studio",
+      "modelUsed": "gemini-3.1-flash-lite",
+      "newMessagesCount": 109,
+      "channelsScanned": [
+        {
+          "channelId": "1584812944657490051",
+          "channelName": "ai",
+          "messageCount": 102
+        },
+        {
+          "channelId": "1584814893175930962",
+          "channelName": "general",
+          "messageCount": 7
+        }
+      ],
+      "executiveSummary": "The Vextor Studio team engaged in an elaborate 'roast battle' between their two AI assistants, Doodle and Vyom, which served as a stress test for the bots' conversational logic. The session highlighted playful friction among members regarding bot utility versus entertainment value, while confirming the identity of 'BlackDragonGod' (Lassi) and their alt account 'Uchiha_sasuke'. The team successfully navigated these meta-discussions while maintaining a high level of collaborative banter.",
+      "insights": [
+        {
+          "title": "Meta-Humorous Bot Testing",
+          "category": "group_dynamics",
+          "targetMember": "Group",
+          "observation": "Members initiated a structured roast battle between Doodle and Vyom, observing them 'fight' in real-time.",
+          "pattern": "Using AI as a proxy for social entertainment and technical boundary testing.",
+          "evidence": [
+            "#ai: Doodle and Vyom trading technical insults regarding memory leaks, kernel processes, and syntax errors."
+          ],
+          "possibleInterpretation": "The team uses these 'battles' to evaluate the quality and humor capacity of their own AI deployments.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Mere entertainment during downtime."
+          ],
+          "historicalComparison": "Aligns with the prior insight that Vextor Studio uses multi-bot interactions for testing.",
+          "limitations": "None."
+        },
+        {
+          "title": "Alt Account Identity Confirmation",
+          "category": "human_behaviour",
+          "targetMember": "BlackDragonGod",
+          "observation": "Shobhit confirmed that 'Uchiha_sasuke' is an alt account belonging to 'BlackDragonGod' (Lassi).",
+          "pattern": "Transparency regarding account usage during collaborative sessions.",
+          "evidence": [
+            "#ai: Shobhit stating 'lassi ki dusri id hai' referring to Uchiha_sasuke."
+          ],
+          "possibleInterpretation": "The team is very open about their digital personas within the small group.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "None."
+          ],
+          "historicalComparison": "Updates the existing memory regarding member identities.",
+          "limitations": "None."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Bot roast battle results",
+          "Confirming identity of alts"
+        ],
+        "insideJokesAndReferences": [
+          "kisi ne kuch nhi dekha",
+          "Lassi",
+          "Roast mode"
+        ],
+        "repeatedQuestions": [
+          "ye uchiha_sasuke kon hai?"
+        ],
+        "misunderstandings": [
+          "Confusion regarding whether Uchiha_sasuke was a real guest or an alt."
+        ]
+      },
+      "limitations": "Analysis is limited to text-based interactions; lack of voice call context prevents assessment of tone during the 'roast battles' beyond emojis and punctuation."
+    },
+    {
+      "id": "rep-1798135694444",
+      "createdAt": "2026-12-24T18:08:14.444Z",
+      "guildId": "1581916917655150625",
+      "guildName": "Vextor Studio",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 146,
+      "channelsScanned": [
+        {
+          "channelId": "1584812944657490051",
+          "channelName": "ai",
+          "messageCount": 137
+        },
+        {
+          "channelId": "1584814893175930962",
+          "channelName": "general",
+          "messageCount": 9
+        }
+      ],
+      "executiveSummary": "Shobhit and I_AM_キラ engaged in an extended, humorous roast battle utilizing both Doodle and the newly introduced AI assistant 'Vyom'. The banter centered around API limits, missed meetings, and I_AM_キラ's running reputation as an elusive team member who dodges events. Shobhit attempted to test Doodle's 'sanskari' mode, adding a layer of playful meta-commentary on AI behavior.",
+      "insights": [
+        {
+          "title": "Multi-AI Integration & Automated Roast Battles",
+          "category": "group_dynamics",
+          "targetMember": "Group",
+          "observation": "OBSERVATION: BlackDragonGod and Shobhit actively deployed and tested two separate AI assistants (Doodle and Vyom) to conduct simultaneous roast battles against I_AM_キラ.",
+          "pattern": "PATTERN: Leveraging custom bots as interactive proxies for peer teasing and group entertainment.",
+          "evidence": [
+            "BlackDragonGod: 'vyom, roast mode on, roast kira' (#ai)",
+            "Shobhit: 'doodle roast prince' (#ai)"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: The team uses bot integration as a creative outlet and a way to bond through automated humor during downtime.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "They are stress-testing bot API limits and prompt reliability."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Extends the established pattern of deploying custom AI assistants within Vextor Studio.",
+          "limitations": "Voice channel context and private DMs are not visible."
+        },
+        {
+          "title": "Persistent Inside Joke: Meeting Evasion",
+          "category": "human_behaviour",
+          "targetMember": "I_AM_キラ",
+          "observation": "OBSERVATION: Doodle and Shobhit repeatedly teased I_AM_キラ about dodging team meetings, launch parties, and interviews using excuses.",
+          "pattern": "PATTERN: Recurring running joke targeting I_AM_キラ's availability and attendance record.",
+          "evidence": [
+            "Doodle: 'Meeting karni hi kyu hai, yeh toh tu hi sabse behtar jaanta hai—jab bhi launch party ya kaam ka time ho, tera favorite excuse jo wahi hai!' (#ai)"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: Harmless peer teasing reinforcing group identity and shared history regarding availability.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Reflects genuine scheduling friction in a startup environment."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Directly aligns with survey insights characterizing I_AM_キラ as having a reputation for dodging events.",
+          "limitations": "Exact nature of the missed meetings is unverified."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "AI roast battle involving Doodle and Vyom",
+          "Meeting attendance and excuse debates"
+        ],
+        "insideJokesAndReferences": [
+          "I_AM_キラ's meeting escape excuses",
+          "The number '67' used for baiting/attendance jokes",
+          "API limit exhaustion from high-frequency bot prompting"
+        ],
+        "repeatedQuestions": [
+          "Doodle are you listening / Sanskari mode requests"
+        ],
+        "misunderstandings": [
+          "Bot mention endpoint syntax error causing Shobhit to instruct plain text mentions"
+        ]
+      },
+      "limitations": "Scan is restricted to public text channels; voice chats and DMs remain unobserved."
+    },
+    {
+      "id": "rep-1798096359213",
+      "createdAt": "2026-12-24T07:12:39.213Z",
+      "guildId": "1581916917655150625",
+      "guildName": "Vextor Studio",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 137,
+      "channelsScanned": [
+        {
+          "channelId": "1583145595147649025",
+          "channelName": "accounting",
+          "messageCount": 1
+        },
+        {
+          "channelId": "1584812944657490051",
+          "channelName": "ai",
+          "messageCount": 45
+        },
+        {
+          "channelId": "1584814893175930962",
+          "channelName": "general",
+          "messageCount": 91
+        }
+      ],
+      "executiveSummary": "The Vextor Studio team engaged in lively bot-testing and banter, introducing a new AI assistant named 'Vyom' built by BlackDragonGod to interact alongside Doodle. Members balanced lighthearted teasing with study sessions and tech exploration, discussing 3D game creation via Unity and Antigravity. Group dynamics remain closely knit, characterized by peer joking and mutual roleplay around leadership and AI development.",
+      "insights": [
+        {
+          "title": "Bot-Mediated Social Play",
+          "category": "group_dynamics",
+          "targetMember": "Group",
+          "observation": "OBSERVATION: Shobhit and BlackDragonGod actively prompted Doodle and the newly introduced bot Vyom to converse with each other in #general.",
+          "pattern": "PATTERN: Using custom AI bots to stage humorous mock debates and test agentic interactions as a form of group entertainment.",
+          "evidence": [
+            "Shobhit in #general: 'Doodle <@1584934765298188360> se milo ye ai assitant jaspreet ne banaya hai...'"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: The team enjoys treating their custom tools as digital pets or crewmates, integrating them into their social routines.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Technical testing of multi-bot API responsiveness in Discord."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Extends previous patterns where Doodle was used to prompt engagement and surveys.",
+          "limitations": "Only observed text interactions in public channels."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Integrating Unity and Antigravity for 3D game creation",
+          "Multi-bot interaction between Doodle and Vyom"
+        ],
+        "insideJokesAndReferences": [
+          "I_AM_キラ's random number '67' responses",
+          "Doodle vs. Vyom creator attribution debate"
+        ],
+        "repeatedQuestions": [
+          "Who built Vyom / who is the boss?"
+        ],
+        "misunderstandings": []
+      },
+      "limitations": "Scan window captures periodic bursts of activity interspersed with long gaps of studying or offline time."
+    },
+    {
+      "id": "rep-1797915957769",
+      "createdAt": "2026-12-22T05:05:57.769Z",
+      "guildId": "1581916917655150625",
+      "guildName": "Vextor Studio",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 650,
+      "channelsScanned": [
+        {
+          "channelId": "1581916918409859114",
+          "channelName": "general",
+          "messageCount": 641
+        },
+        {
+          "channelId": "1583145595147649025",
+          "channelName": "accounting",
+          "messageCount": 9
+        }
+      ],
+      "executiveSummary": "The Vextor Studio team (comprising BlackDragonGod/Lassi, Shobhit, and I_AM_キラ) is actively organizing and strategizing their startup/agency operations, discussing business models like B2B2C printing shop partnerships for digital business cards (\"Vextor Cards\"), and reacting to AI tool subscription pricing. Interactions are characterized by playful hierarchy-play (referring to each other as boss), shared academic/exam experiences, and technical discussions around web development and AI. The server's overall participation is fluctuating but showing active collaboration among core members.",
+      "insights": [
+        {
+          "title": "Startup Strategy Evolution: Vextor Cards",
+          "category": "group_dynamics",
+          "targetMember": "Group",
+          "observation": "OBSERVATION: The team formulated a B2B2C strategy to partner with local print shops, bundling customized digital business cards (Vextor Cards with QR codes linking to websites) with physical prints.",
+          "pattern": "PATTERN: Iterative brainstorming leading to practical business execution plans.",
+          "evidence": [
+            "BlackDragonGod & Doodle #general: 'jese apne team cards aur vextor card banaunga aur ye idea bohot mast h'"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: The group is actively trying to solve customer acquisition challenges by leveraging existing local business traffic.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Ideas may remain conceptual without physical execution."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: First major strategic roadmap documented for Vextor Studio.",
+          "limitations": "Details on actual implementation steps are still sparse."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Vextor Card digital business card implementation",
+          "AI tool subscription pricing and feasibility"
+        ],
+        "insideJokesAndReferences": [
+          "Calling BlackDragonGod and Shobhit 'boss' while roleplaying as an employee",
+          "67 rupees monthly salary joke"
+        ],
+        "repeatedQuestions": [
+          "What is your role / what skills do you have?"
+        ],
+        "misunderstandings": [
+          "Initial debates on whether B2B2C printing shop partnerships limit client potential"
+        ]
+      },
+      "limitations": "Observations are limited to text channels #general and #accounting; voice channel coordination and DMs are unobserved."
+    }
+  ],
+  "survey": {
+    "contextKey": "server-1581916917655150625",
+    "label": "Vextor Studio",
+    "detectedVibe": "Hinglish tech banter with playful peer teasing",
+    "users": {
+      "1023606616488149102": {
+        "userId": "1023606616488149102",
+        "username": "Shobhit",
+        "displayName": "Shobhit",
+        "languageTone": "Casual Hinglish, directing and engaging peers",
+        "personalityTraits": [
+          "Collaborative",
+          "Initiator",
+          "Laid-back under pressure",
+          "Teasing",
+          "Engaged",
+          "Viewed as calm during emergencies",
+          "Known for giving unhelpful gyan"
+        ],
+        "psychologyInsights": [
+          "Directs peers to participate in group polls actively",
+          "Shares matching coping mechanisms with peers",
+          "Enjoys calling out peers and driving team participation in polls",
+          "Perceived by peers as overly relaxed under pressure"
+        ],
+        "habitsAndPreferences": [
+          "Uses bot commands to coordinate team activities",
+          "Chooses sleep over stress",
+          "Proactively commands and prompts friends to vote",
+          "Chills instead of fixing bugs immediately"
+        ],
+        "socialDynamics": [
+          "Drives engagement within the studio team",
+          "Aligns with group humor style",
+          "Acts as a catalyst for group interactions and playful call-outs",
+          "Identified by the team as the philosophical advisor during crises"
+        ],
+        "secretsAndFunFacts": [
+          "Prompted teammates to vote in the survey",
+          "Postpones debugging to the next morning",
+          "Leads the charge in highlighting teammates' funny habits",
+          "Known for offering unsolicited advice during code crashes"
+        ],
+        "totalVotes": 3,
+        "lastUpdatedAt": "2026-12-22T06:16:44.892Z"
+      },
+      "1431495312979001447": {
+        "userId": "1431495312979001447",
+        "username": "I_AM_キラ",
+        "displayName": "I_AM_キラ",
+        "languageTone": "Casual Hinglish tech slang",
+        "personalityTraits": [
+          "Responsive",
+          "Supportive teammate",
+          "Laid-back under pressure",
+          "Humorous",
+          "Self-aware",
+          "Playful",
+          "Sporting",
+          "Elusive",
+          "Busy schedule reputation",
+          "Playfully points fingers at peers",
+          "Engages in group roasting"
+        ],
+        "psychologyInsights": [
+          "Quickly complies with peer prompts and acknowledges group hierarchy",
+          "Prefers avoidance over panic during crisis",
+          "Willingly embraces group jokes about their own disappearing tendencies",
+          "Viewed by the team as likely to dodge social gatherings or events using meetings as an excuse",
+          "Enjoys deflecting crisis stress onto friends"
+        ],
+        "habitsAndPreferences": [
+          "Participates promptly when prompted by teammates",
+          "Chooses sleep over stress",
+          "Voted for themselves to lean into group humor",
+          "Often cited as missing in action during launch parties or team events",
+          "Actively participates in team polls"
+        ],
+        "socialDynamics": [
+          "Acknowledges peers as main drivers of work",
+          "Participates easily with peers",
+          "Participates actively in team banter and agrees with group consensus",
+          "Running joke in the studio regarding availability and attendance",
+          "Teases Shobhit about giving gyan during bugs"
+        ],
+        "secretsAndFunFacts": [
+          "Referred to voted teammate as the main boss",
+          "Deals with broken code by going to sleep",
+          "Known by peers for disappearing under the guise of meetings",
+          "Unanimously voted as the one who ghosts launch parties by citing meetings",
+          "Involved in Vextor Studio development"
+        ],
+        "totalVotes": 4,
+        "lastUpdatedAt": "2026-12-22T06:16:44.892Z"
+      },
+      "1358113491302613082": {
+        "userId": "1358113491302613082",
+        "username": "devilghost_23",
+        "displayName": "BlackDragonGod",
+        "languageTone": "",
+        "personalityTraits": [
+          "Hardworking",
+          "Dedicated"
+        ],
+        "psychologyInsights": [
+          "Recognized by peers as the primary nighttime hustler and engine of the studio"
+        ],
+        "habitsAndPreferences": [
+          "Coding or working through the night"
+        ],
+        "socialDynamics": [
+          "Viewed by team majority as the secret engine of Vextor Studio"
+        ],
+        "secretsAndFunFacts": [
+          "Unanimously voted as the studio's top nocturnal hustler"
+        ],
+        "totalVotes": 0,
+        "lastUpdatedAt": "2026-12-22T06:02:46.428Z"
+      }
+    },
+    "recentQuestions": [
+      "Vextor Studio mein asli 'hustler' kaun hai jo raat bhar coding ya kaam karta rehta hai?",
+      "Jab deadline sar pe ho aur code fat raha ho, toh tumhara reaction kya hota hai?",
+      "Jab Vextor Cards ki launch party hogi, toh sabse pehle kaun late aayega ya gayab ho jayega?",
+      "Jab tumhari khud ki banayi hui AI model ya code achanak error dene lage, toh tumhara pehla reaction kya hota hai?",
+      "Din bhar me AI tools aur ChatGPT ke sath kitna time nikalta hai?",
+      "Coding ya model training ke beech me jab brain fry ho jata hai, toh sabse zyada time kahan waste hota hai?",
+      "Jab raat ke 2 baj rahe ho aur coding/training achanak atak jaaye, toh tumhara sabse pehla go-to move kya hota hai?",
+      "Jab Vextor Studio ke code mein achanak massive bug aa jaye aur sabki phat rahi ho, toh sabse pehle kaun 'mujhe kuch nahi pata' bolke gayab hota hai?"
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "guildId": "dm:1583122223621734675",
+  "guildName": "DM · BlackDragonGod",
+  "updatedAt": "2026-12-24T07:13:26.839Z",
+  "groupOverview": {
+    "summary": "Direct message exchange between user BlackDragonGod and Doodle bot.",
+    "totalMessagesAnalyzed": 3,
+    "activeMembersCount": 1,
+    "participationTrend": "sporadic",
+    "dominantTopics": [
+      {
+        "topic": "Server invitations / Networking",
+        "frequency": 1,
+        "sentiment": "neutral",
+        "trend": "steady"
+      }
+    ],
+    "subcommunities": [],
+    "groupDynamicsSummary": "One-on-one direct message interaction characterized by sporadic user outreach and automated conversational responses.",
+    "recurringMisunderstandings": [],
+    "collaborationPatterns": []
+  },
+  "members": {
+    "1358113491302613082": {
+      "userId": "1358113491302613082",
+      "username": "BlackDragonGod",
+      "displayName": "BlackDragonGod",
+      "optedOut": false,
+      "communicationStyles": [
+        "reserved"
+      ],
+      "socialRoles": [
+        "observer"
+      ],
+      "psychologicalIndicators": {
+        "communicationConfidence": "Neutral, minimal engagement",
+        "emotionalExpression": "Reserved / understated",
+        "empathyAndAcknowledgement": "Not observable",
+        "conflictResolution": "Not observable",
+        "decisionMaking": "Not observable",
+        "cooperation": "Not observable",
+        "humourAndSarcasm": "Not observable",
+        "discussionParticipation": "Low / sporadic",
+        "disagreementResponse": "Not observable",
+        "conversationalConsistency": "Low / intermittent",
+        "communicationPreferences": "Direct messaging via links and brief greetings"
+      },
+      "frequentlyDiscussedTopics": [
+        "External servers"
+      ],
+      "interactionPartners": [],
+      "participationTrend": "sporadic",
+      "temporaryVsConsistent": {
+        "consistentPatterns": [
+          "Infrequent, brief message drops"
+        ],
+        "temporaryBehaviors": [
+          "Sharing external invite links"
+        ]
+      },
+      "recentContext": "Initiated contact with a greeting and later shared an external Discord server invite.",
+      "lastUpdatedAt": "2026-12-24T07:13:26.839Z",
+      "messageCount": 2
+    }
+  },
+  "relationshipEdges": [],
+  "timeline": [
+    {
+      "id": "tl-1798096406839",
+      "timestamp": "2026-12-24T07:13:26.839Z",
+      "periodLabel": "2026-12-17 to 2026-12-22",
+      "title": "Initial DM Contact & Link Share",
+      "summary": "BlackDragonGod initiated contact in the DM channel with a greeting and an external server invite link.",
+      "detectedChanges": [
+        "Transition from initial greeting to sharing external links."
+      ],
+      "evidence": [
+        "BlackDragonGod: hii",
+        "BlackDragonGod: https://discord.gg/4tQ5GUzX7"
+      ],
+      "confidence": "High"
+    }
+  ],
+  "researchLog": [
+    {
+      "id": "rl-1798096406839-irot",
+      "timestamp": "2026-12-24T07:13:26.839Z",
+      "type": "hypothesis",
+      "statement": "BlackDragonGod uses the DM channel sporadically, potentially for testing bot reactions or sharing links rather than sustained conversation.",
+      "status": "evaluating",
+      "confidence": "Medium",
+      "evidence": [
+        "Messages are spaced days apart with minimal text ('hii', invite link)."
+      ],
+      "limitations": "Only 3 messages analyzed so far."
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-1798096406839",
+      "createdAt": "2026-12-24T07:13:26.839Z",
+      "guildId": "dm:1583122223621734675",
+      "guildName": "DM · BlackDragonGod",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 3,
+      "channelsScanned": [
+        {
+          "channelId": "1583122223621734675",
+          "channelName": "Direct Message",
+          "messageCount": 3
+        }
+      ],
+      "executiveSummary": "This initial scan of the direct message conversation between BlackDragonGod and Doodle covers three sporadic messages spanning December 2026. The interaction began with a casual greeting ('hii') followed by an unprompted Discord invite link drop, which received a playful, guarded response from the bot. Data is currently minimal, establishing the initial baseline for this private channel.",
+      "insights": [
+        {
+          "title": "Unsolicited Server Invite Link",
+          "category": "conversation_intelligence",
+          "targetMember": "BlackDragonGod",
+          "observation": "OBSERVATION: BlackDragonGod sent a Discord invite link directly to the bot without prior conversational context or prompt.",
+          "pattern": "PATTERN: Isolated outbound link sharing.",
+          "evidence": [
+            "BlackDragonGod (id:1358113491302613082): https://discord.gg/4tQ5GUzX7"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: The user may be testing bot responsiveness, promoting another community, or mistakenly pasting a link.",
+          "confidence": "Medium",
+          "alternativeExplanations": [
+            "Accidental paste",
+            "Bot capability testing"
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: First recorded interaction of this type in this DM space.",
+          "limitations": "Very small sample size (3 messages total)."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [],
+        "insideJokesAndReferences": [],
+        "repeatedQuestions": [],
+        "misunderstandings": []
+      },
+      "limitations": "Extremely limited data set consisting of only 3 messages spanning multiple days, preventing deep behavioral trend analysis."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "1540608346401407006": {
+    "guildId": "1540608346401407006",
+    "guildName": "Arc",
+    "enabled": false,
+    "intervalMinutes": 60,
+    "model": "gemini-3.5-flash-lite",
+    "nextRunAt": null,
+    "lastRunAt": null,
+    "lastStatus": "idle",
+    "lastError": null,
+    "channelCursors": {},
+    "channelNames": {},
+    "totalMessagesScanned": 0,
+    "totalReportsGenerated": 0
+  },
+  "1581557736485691435": {
+    "guildId": "1581557736485691435",
+    "guildName": "Study",
+    "enabled": true,
+    "intervalMinutes": 60,
+    "model": "gemini-3.5-flash-lite",
+    "nextRunAt": "2026-12-25T10:03:59.536Z",
+    "lastRunAt": "2026-12-25T09:03:59.526Z",
+    "lastStatus": "success",
+    "lastError": null,
+    "channelCursors": {
+      "1581557738113335317": "1583518830771179654",
+      "1581557738113335318": "1581561421433675916",
+      "1583428824383885312": "1585944242164080781",
+      "1581557738113335322": "1582388071968673893",
+      "1581557738113335323": "1583515274349518961",
+      "1585553409929511026": "1585707480527413389"
+    },
+    "channelNames": {
+      "1581557738113335317": "welcome-and-rules",
+      "1581557738113335318": "announcements",
+      "1581557738113335319": "resources",
+      "1583428824383885312": "general",
+      "1581557738113335322": "meeting-plans",
+      "1581557738113335323": "off-topic",
+      "1584617574816161832": "fun",
+      "1585553409929511026": "model_training"
+    },
+    "totalMessagesScanned": 7739,
+    "totalReportsGenerated": 20
+  },
+  "1581916917655150625": {
+    "guildId": "1581916917655150625",
+    "guildName": "Vextor Studio",
+    "enabled": true,
+    "intervalMinutes": 360,
+    "model": "gemini-3.5-flash-lite",
+    "nextRunAt": "2026-12-25T10:59:59.062Z",
+    "lastRunAt": "2026-12-24T18:27:53.142Z",
+    "lastStatus": "error",
+    "lastError": "fetch failed",
+    "channelCursors": {
+      "1581916918409859114": "1584798958738472983",
+      "1583145595147649025": "1584817732497440902",
+      "1584812944657490051": "1585725429988466882",
+      "1584814893175930962": "1585723797158498476"
+    },
+    "channelNames": {
+      "1581916918409859114": "general",
+      "1583145595147649025": "accounting",
+      "1583400607375433769": "ai",
+      "1584812944657490051": "ai",
+      "1584814893175930962": "general"
+    },
+    "totalMessagesScanned": 1042,
+    "totalReportsGenerated": 4
+  },
+  "dm:1584467478308720790": {
+    "guildId": "dm:1584467478308720790",
+    "guildName": "DM · 67",
+    "enabled": false,
+    "intervalMinutes": 60,
+    "model": "gemini-3.5-flash-lite",
+    "nextRunAt": null,
+    "lastRunAt": null,
+    "lastStatus": "idle",
+    "lastError": null,
+    "channelCursors": {},
+    "channelNames": {},
+    "totalMessagesScanned": 0,
+    "totalReportsGenerated": 0
+  },
+  "dm:1583036662085058641": {
+    "guildId": "dm:1583036662085058641",
+    "guildName": "DM · Shobhit",
+    "enabled": false,
+    "intervalMinutes": 60,
+    "model": "gemini-3.5-flash-lite",
+    "nextRunAt": null,
+    "lastRunAt": null,
+    "lastStatus": "idle",
+    "lastError": null,
+    "channelCursors": {},
+    "channelNames": {},
+    "totalMessagesScanned": 0,
+    "totalReportsGenerated": 0
+  },
+  "dm:1583122223621734675": {
+    "guildId": "dm:1583122223621734675",
+    "guildName": "DM · BlackDragonGod",
+    "enabled": false,
+    "intervalMinutes": 60,
+    "model": "gemini-3.5-flash-lite",
+    "nextRunAt": null,
+    "lastRunAt": "2026-12-24T07:13:26.839Z",
+    "lastStatus": "success",
+    "lastError": null,
+    "channelCursors": {
+      "1583122223621734675": "1584888766898770022"
+    },
+    "channelNames": {
+      "1583122223621734675": "Direct Message"
+    },
+    "totalMessagesScanned": 3,
+    "totalReportsGenerated": 1
+  }
+}

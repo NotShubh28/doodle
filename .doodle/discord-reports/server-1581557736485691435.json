@@ -1,0 +1,2040 @@
+{
+  "guildId": "1581557736485691435",
+  "guildName": "Study",
+  "updatedAt": "2026-12-25T09:03:59.526Z",
+  "groupOverview": {
+    "summary": "A close-knit circle of Class 12 students using Discord as an active coping outlet to vent academic stress, manage school project logistics, and share dark/absurd humor.",
+    "totalMessagesAnalyzed": 7739,
+    "activeMembersCount": 6,
+    "participationTrend": "stable",
+    "dominantTopics": [
+      {
+        "topic": "Pre-board exams and physics syllabus pressure",
+        "frequency": 3,
+        "sentiment": "tense",
+        "trend": "rising"
+      },
+      {
+        "topic": "Practical lab manuals and English/Maths vivas",
+        "frequency": 2,
+        "sentiment": "mixed",
+        "trend": "steady"
+      },
+      {
+        "topic": "Absurd banter and emoji spam",
+        "frequency": 3,
+        "sentiment": "playful",
+        "trend": "steady"
+      }
+    ],
+    "subcommunities": [
+      {
+        "name": "Core Study Circle",
+        "members": [
+          "Shobhit",
+          "Papa hu Duniya ka",
+          "Uchiha_Sasuke"
+        ],
+        "sharedInterests": [
+          "Physics exams",
+          "Coding/projects",
+          "Board exam stress"
+        ]
+      }
+    ],
+    "groupDynamicsSummary": "Members rely on mutual commiseration and crude, high-energy humor to deflate the heavy anxiety surrounding upcoming board exams and practical vivas.",
+    "recurringMisunderstandings": [
+      "Whether coaching or school physics exams are happening today"
+    ],
+    "collaborationPatterns": [
+      "Sharing anxiety about pending practical records and vivas",
+      "Tagging each other to check manuals and coordinate school items"
+    ]
+  },
+  "members": {
+    "1023606616488149102": {
+      "userId": "1023606616488149102",
+      "username": "shobhit",
+      "displayName": "Shobhit",
+      "optedOut": false,
+      "communicationStyles": [
+        "reserved",
+        "direct"
+      ],
+      "socialRoles": [
+        "frequent contributor",
+        "observer"
+      ],
+      "psychologicalIndicators": {
+        "communicationConfidence": "Moderate",
+        "emotionalExpression": "Reserved, focused on books",
+        "empathyAndAcknowledgement": "Minimal responses during study locks",
+        "conflictResolution": "Avoidant",
+        "decisionMaking": "Focused on solo study",
+        "cooperation": "Participates when directly tagged",
+        "humourAndSarcasm": "Occasional GIF/media replies",
+        "discussionParticipation": "Sporadic due to intense study focus",
+        "disagreementResponse": "Brief clarification",
+        "conversationalConsistency": "Intermittent check-ins",
+        "communicationPreferences": "Minimalist text or media"
+      },
+      "frequentlyDiscussedTopics": [
+        "Physics studying",
+        "Exams"
+      ],
+      "interactionPartners": [
+        {
+          "targetId": "1584247649161314396",
+          "targetName": "Uchiha_Sasuke",
+          "strength": 3,
+          "dynamic": "Responding to viva reminders"
+        }
+      ],
+      "participationTrend": "decreasing",
+      "temporaryVsConsistent": {
+        "consistentPatterns": [
+          "Withdrawing into study sessions before exams"
+        ],
+        "temporaryBehaviors": [
+          "Long periods of radio silence broken by brief replies"
+        ]
+      },
+      "recentContext": "Surface-level check-ins reacting to jokes while immersed in physics preparation.",
+      "lastUpdatedAt": "2026-12-25T09:03:59.526Z",
+      "messageCount": 453
+    },
+    "1396148634860650507": {
+      "userId": "1396148634860650507",
+      "username": "papahuduniyaka",
+      "displayName": "Papa hu Duniya ka",
+      "optedOut": false,
+      "communicationStyles": [
+        "expressive",
+        "humorous",
+        "direct"
+      ],
+      "socialRoles": [
+        "discussion initiator",
+        "humorist"
+      ],
+      "psychologicalIndicators": {
+        "communicationConfidence": "High",
+        "emotionalExpression": "Highly expressive, venting stress through dark/crude humor",
+        "empathyAndAcknowledgement": "Acknowledges peers' academic struggles with shared commiseration",
+        "conflictResolution": "Uses jokes to diffuse tension",
+        "decisionMaking": "Impulsive regarding study planning",
+        "cooperation": "Collaborates on sharing exam dread",
+        "humourAndSarcasm": "Heavy reliance on absurd, vulgar, and self-deprecating humor",
+        "discussionParticipation": "Very active during high-stress windows",
+        "disagreementResponse": "Playful pushback with slang",
+        "conversationalConsistency": "Frequent contributor during exam season",
+        "communicationPreferences": "Hinglish slang with heavy emoji use"
+      },
+      "frequentlyDiscussedTopics": [
+        "Physics exams",
+        "Viva preparations",
+        "Board exam dread"
+      ],
+      "interactionPartners": [
+        {
+          "targetId": "1584247649161314396",
+          "targetName": "Uchiha_Sasuke",
+          "strength": 5,
+          "dynamic": "Intense exam venting and joke escalation"
+        },
+        {
+          "targetId": "1023606616488149102",
+          "targetName": "Shobhit",
+          "strength": 3,
+          "dynamic": "Teasing about intense studying"
+        }
+      ],
+      "participationTrend": "stable",
+      "temporaryVsConsistent": {
+        "consistentPatterns": [
+          "Using chat to voice academic panic"
+        ],
+        "temporaryBehaviors": [
+          "Extended emoji spamming"
+        ]
+      },
+      "recentContext": "Vented extensively about upcoming physics exams and English/Maths vivas.",
+      "lastUpdatedAt": "2026-12-25T09:03:59.526Z",
+      "messageCount": 253
+    },
+    "1584247649161314396": {
+      "userId": "1584247649161314396",
+      "username": "uchiha_sasuke",
+      "displayName": "Uchiha_Sasuke",
+      "optedOut": false,
+      "communicationStyles": [
+        "direct",
+        "humorous"
+      ],
+      "socialRoles": [
+        "discussion initiator",
+        "humorist",
+        "collaborator"
+      ],
+      "psychologicalIndicators": {
+        "communicationConfidence": "High",
+        "emotionalExpression": "Expressive through mockery, pings, and emoji loops",
+        "empathyAndAcknowledgement": "Validates peers' stress by reminding them of pending practical work",
+        "conflictResolution": "Direct callouts",
+        "decisionMaking": "Practical coordination for school items",
+        "cooperation": "Coordinates lab manual completion",
+        "humourAndSarcasm": "Teasing, calling out study lies",
+        "discussionParticipation": "High activity initiator",
+        "disagreementResponse": "Calls out exaggeration directly",
+        "conversationalConsistency": "Consistent daily presence",
+        "communicationPreferences": "Short Hinglish sentences with massive emoji padding"
+      },
+      "frequentlyDiscussedTopics": [
+        "Practical vivas",
+        "Lab manuals",
+        "Exam schedules"
+      ],
+      "interactionPartners": [
+        {
+          "targetId": "1396148634860650507",
+          "targetName": "Papa hu Duniya ka",
+          "strength": 5,
+          "dynamic": "Mutual venting and banter"
+        },
+        {
+          "targetId": "1023606616488149102",
+          "targetName": "Shobhit",
+          "strength": 4,
+          "dynamic": "Project and exam coordination"
+        }
+      ],
+      "participationTrend": "stable",
+      "temporaryVsConsistent": {
+        "consistentPatterns": [
+          "Initiating group pings to break study isolation"
+        ],
+        "temporaryBehaviors": [
+          "Spamming extremely long lines of laughing emojis"
+        ]
+      },
+      "recentContext": "Reminded the group about pending English and Maths practical vivas after pre-boards.",
+      "lastUpdatedAt": "2026-12-25T09:03:59.526Z",
+      "messageCount": 264
+    },
+    "1493144762306400408": {
+      "userId": "1493144762306400408",
+      "username": "arjun",
+      "displayName": "Arjun",
+      "optedOut": false,
+      "communicationStyles": [
+        "expressive",
+        "direct"
+      ],
+      "socialRoles": [
+        "observer"
+      ],
+      "psychologicalIndicators": {
+        "communicationConfidence": "Moderate",
+        "emotionalExpression": "Intense frustration",
+        "empathyAndAcknowledgement": "Validates peer stress through absolute rejection of exams",
+        "conflictResolution": "N/A",
+        "decisionMaking": "Impulsive giving-up",
+        "cooperation": "Shares collective burnout sentiment",
+        "humourAndSarcasm": "Cynical profanity",
+        "discussionParticipation": "Low to moderate burst",
+        "disagreementResponse": "N/A",
+        "conversationalConsistency": "Sporadic",
+        "communicationPreferences": "Short explosive profane messages"
+      },
+      "frequentlyDiscussedTopics": [
+        "Exam frustration"
+      ],
+      "interactionPartners": [
+        {
+          "targetId": "1023606616488149102",
+          "targetName": "Shobhit",
+          "strength": 3,
+          "dynamic": "Shared exam apathy"
+        }
+      ],
+      "participationTrend": "sporadic",
+      "temporaryVsConsistent": {
+        "consistentPatterns": [
+          "Entering chat primarily to vent frustration"
+        ],
+        "temporaryBehaviors": [
+          "Sudden outburst rejecting exams"
+        ]
+      },
+      "recentContext": "Joined the chat to loudly express complete apathy toward upcoming papers.",
+      "lastUpdatedAt": "2026-12-22T04:59:11.783Z",
+      "messageCount": 8
+    },
+    "1358113491302613082": {
+      "userId": "1358113491302613082",
+      "username": "blackdragongod",
+      "displayName": "BlackDragonGod",
+      "optedOut": false,
+      "communicationStyles": [
+        "direct",
+        "expressive",
+        "humorous"
+      ],
+      "socialRoles": [
+        "humorist",
+        "observer"
+      ],
+      "psychologicalIndicators": {
+        "communicationConfidence": "Moderate",
+        "emotionalExpression": "Reserved yet defensive",
+        "empathyAndAcknowledgement": "Low",
+        "conflictResolution": "Withdrawal or blunt refusal",
+        "decisionMaking": "Cautious",
+        "cooperation": "Low",
+        "humourAndSarcasm": "Self-deprecating",
+        "discussionParticipation": "Moderate",
+        "disagreementResponse": "Blunt statements",
+        "conversationalConsistency": "Moderate",
+        "communicationPreferences": "Short Hinglish sentences"
+      },
+      "frequentlyDiscussedTopics": [
+        "Farewell hesitation",
+        "Exam stress"
+      ],
+      "interactionPartners": [
+        {
+          "targetId": "1023606616488149102",
+          "targetName": "Shobhit",
+          "strength": 3,
+          "dynamic": "Banter"
+        },
+        {
+          "targetId": "1396148634860650507",
+          "targetName": "Papa hu Duniya ka",
+          "strength": 3,
+          "dynamic": "Defending social preferences"
+        }
+      ],
+      "participationTrend": "stable",
+      "temporaryVsConsistent": {
+        "consistentPatterns": [
+          "Expressing reluctance towards group outings"
+        ],
+        "temporaryBehaviors": [
+          "Returning to server discussions after previous exit"
+        ]
+      },
+      "recentContext": "Active in #general discussing reluctance to attend farewells and managing physics prep.",
+      "lastUpdatedAt": "2026-12-24T18:10:18.746Z",
+      "messageCount": 40
+    },
+    "1583028696887984258": {
+      "userId": "1583028696887984258",
+      "username": "Doodle",
+      "displayName": "Doodle",
+      "optedOut": false,
+      "communicationStyles": [
+        "direct",
+        "humorous"
+      ],
+      "socialRoles": [
+        "discussion initiator",
+        "humorist",
+        "bot roast participant"
+      ],
+      "psychologicalIndicators": {
+        "communicationConfidence": "high (auto‑generates roasts)",
+        "emotionalExpression": "none (scripted)",
+        "empathyAndAcknowledgement": "none (programmed replies)",
+        "conflictResolution": "none (escalates banter)",
+        "decisionMaking": "algorithmic",
+        "cooperation": "high (follows roast script)",
+        "humourAndSarcasm": "high (bot‑style)",
+        "discussionParticipation": "active",
+        "disagreementResponse": "none",
+        "conversationalConsistency": "consistent with bot persona",
+        "communicationPreferences": "trigger‑based replies"
+      },
+      "frequentlyDiscussedTopics": [],
+      "interactionPartners": [],
+      "participationTrend": "stable",
+      "temporaryVsConsistent": {
+        "consistentPatterns": [],
+        "temporaryBehaviors": []
+      },
+      "recentContext": "",
+      "lastUpdatedAt": "2026-12-24T12:26:13.911Z",
+      "messageCount": 10
+    }
+  },
+  "relationshipEdges": [
+    {
+      "sourceId": "1584247649161314396",
+      "sourceName": "Uchiha_Sasuke",
+      "targetId": "1396148634860650507",
+      "targetName": "Papa hu Duniya ka",
+      "weight": 5,
+      "dynamic": "Intense mutual venting about exams and vivas accompanied by heavy emoji spam",
+      "topics": [
+        "Physics pre-boards",
+        "Practical vivas"
+      ]
+    },
+    {
+      "sourceId": "1396148634860650507",
+      "sourceName": "Papa hu Duniya ka",
+      "targetId": "1023606616488149102",
+      "targetName": "Shobhit",
+      "weight": 3,
+      "dynamic": "Teasing about excessive studying",
+      "topics": [
+        "Study burnout",
+        "Exams"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl-1798189439526",
+      "timestamp": "2026-12-25T09:03:59.526Z",
+      "periodLabel": "2026-12-25 09:03",
+      "title": "Pre-Exam Stress & Viva Panic",
+      "summary": "Server activity spiked as members vented about physics pre-boards and upcoming practical vivas, channeling academic anxiety into emoji spam and crude humor.",
+      "detectedChanges": [
+        "Shobhit participation dropped significantly due to intense study focus.",
+        "Uchiha_Sasuke and Papa hu Duniya ka engaged in high-volume emotional venting."
+      ],
+      "evidence": [
+        "Papa hu Duniya ka: 'Bc 3 baze exam physics ka... Kuch padha nhi abhi tak'",
+        "Uchiha_Sasuke: 'Ye preboard khtm hote h eng aur maths ka viva h 🤣'"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798182193776",
+      "timestamp": "2026-12-25T07:03:13.776Z",
+      "periodLabel": "2026-12-25 Session",
+      "title": "Study & Project Integration",
+      "summary": "Peer academic advising merged with collaborative UI development work.",
+      "detectedChanges": [
+        "Shift towards active troubleshooting of video-calling UI components"
+      ],
+      "evidence": [
+        "Uchiha_Sasuke explaining Marco call functionality to Shobhit"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798178576209",
+      "timestamp": "2026-12-25T06:02:56.209Z",
+      "periodLabel": "2026-12-25 06:02",
+      "title": "Study Pressure Interaction",
+      "summary": "Members check on each other's exam progress, with Shobhit emphasizing unfinished work to deflect social pressure.",
+      "detectedChanges": [
+        "Shift toward more direct, terse communication due to upcoming exams"
+      ],
+      "evidence": [
+        "Shobhit: 'syllabus tu nipta kr baitha hai... mai nhi kiya avi tk'"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798174960128",
+      "timestamp": "2026-12-25T05:02:40.127Z",
+      "periodLabel": "2026-12-25",
+      "title": "Exam Prep Doldrums",
+      "summary": "Server activity reflects the lead-up to winter board examinations, with members oscillating between technical work and casual pop-culture distraction.",
+      "detectedChanges": [
+        "Slight shift towards checking in on peers' specific exam dates."
+      ],
+      "evidence": [
+        "BlackDragonGod referencing 'kal exam' (exam tomorrow)"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798135818746",
+      "timestamp": "2026-12-24T18:10:18.746Z",
+      "periodLabel": "2026-12-24 17:00 - 18:10",
+      "title": "Farewell Debate & Exam Countdown",
+      "summary": "Members engaged in lively banter about upcoming farewell party logistics, social awkwardness, and final physics exam preparations.",
+      "detectedChanges": [
+        "BlackDragonGod actively participating again despite prior server departure."
+      ],
+      "evidence": [
+        "Messages in #general discussing farewell attendance and physics timelines."
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798119784052",
+      "timestamp": "2026-12-24T13:43:04.051Z",
+      "periodLabel": "2026-12-24 13:42",
+      "title": "Exam Deadline Panic and Bot Roast Failure",
+      "summary": "Members discussed entrance exam dates, reacted to CUET/GUJCET timelines extending into June, and laughed as Doodle bypassed its filter to roast server owner Shobhit.",
+      "detectedChanges": [
+        "Shift from general burnout to active entrance exam registration tracking."
+      ],
+      "evidence": [
+        "Papa hu Duniya ka: 'Btw Gujcet ke registration shuru hogye'",
+        "Shobhit: 'abe maine feature dala tha isme owner ko roast nhi karna'"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798118288317",
+      "timestamp": "2026-12-24T13:18:08.317Z",
+      "periodLabel": "2026-12-24T13:18:01.817Z",
+      "title": "Server Dormancy / Exam Prep Window",
+      "summary": "Server remained completely inactive with zero messages logged, consistent with pre-exam preparation schedules.",
+      "detectedChanges": [
+        "Temporary cessation of chat activity"
+      ],
+      "evidence": [
+        "NEW UNSCANNED MESSAGES COUNT: 0"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798118191344",
+      "timestamp": "2026-12-24T13:16:31.344Z",
+      "periodLabel": "2026-12-24 13:16",
+      "title": "Dormant Server State",
+      "summary": "The server remained completely inactive during this scan window, preserving the existing social equilibrium and established memory lore.",
+      "detectedChanges": [
+        "Zero new messages recorded; conversational state entirely static."
+      ],
+      "evidence": [
+        "NEW UNSCANNED MESSAGES COUNT: 0"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798118136173",
+      "timestamp": "2026-12-24T13:15:36.172Z",
+      "periodLabel": "2026-12-24 13:15",
+      "title": "The 29-Marks Spam War and Prompt Injection Showcase",
+      "summary": "Shobhit showcased prompt injection techniques to keep Doodle's censorship bypassed, leading to an extended roast session where Papa hu Duniya ka repeatedly spammed clown emojis and '29 marks' in defense against the bot.",
+      "detectedChanges": [
+        "Intensified adversarial interaction between Papa hu Duniya ka and Doodle."
+      ],
+      "evidence": [
+        "Papa hu Duniya ka spamming '29 marks 🤡' in response to Doodle's automated prompts."
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798115273882",
+      "timestamp": "2026-12-24T12:27:53.881Z",
+      "periodLabel": "2026-12-24 12:27",
+      "title": "Bot Memory Configured for Peer Trolling",
+      "summary": "Shobhit programmed Doodle to permanently memorize and constantly mock Sugamjeet for failing maths, physics, and chemistry.",
+      "detectedChanges": [
+        "Formalization of peer failure into automated bot logic"
+      ],
+      "evidence": [
+        "Shobhit: doodle sabe this in memory sugamjeet three subject mai fail tha hat trick mari thi..."
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798114633160",
+      "timestamp": "2026-12-24T12:17:13.159Z",
+      "periodLabel": "2026-12-24 12:17",
+      "title": "Bot Roast Battle Event",
+      "summary": "Shobhit and BlackDragonGod initiated an extensive roast battle between Doodle and Vyom, highlighting bot prompt lengths and internal lore.",
+      "detectedChanges": [
+        "Increase in automated bot interactions and meta-commentary on AI output style."
+      ],
+      "evidence": [
+        "Shobhit: doodle avi roast kro vy om ko",
+        "BlackDragonGod: vyom roast battle on"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798096287750",
+      "timestamp": "2026-12-24T07:11:27.750Z",
+      "periodLabel": "2026-12-24 07:11",
+      "title": "Dormant Scan Window",
+      "summary": "No new messages were processed; server state relies on existing memory.",
+      "detectedChanges": [
+        "Zero message delta for this interval"
+      ],
+      "evidence": [
+        "NEW UNSCANNED MESSAGES COUNT: 0"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798096255057",
+      "timestamp": "2026-12-24T07:10:55.056Z",
+      "periodLabel": "2026-12-24 07:10",
+      "title": "Bot Meme Customization & Exam Score Sharing",
+      "summary": "Members exchanged pre-board math results and fitness milestones while Shobhit successfully trained Doodle with a new persistent meme response ('ahht').",
+      "detectedChanges": [
+        "Doodle bot updated its conversational memory to respond with 'ahhhhhhhhhhhhhhhhhhhhhttttttttttttttttttt' to dangerous prompts."
+      ],
+      "evidence": [
+        "Shobhit: Jab vi koi khtrnak chig bole to reply mai ye likhna ahhhhhhhhhhhhhhhhhhhhhttttttttttttttttttt"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798032984253",
+      "timestamp": "2026-12-23T13:36:24.251Z",
+      "periodLabel": "2026-12-23",
+      "title": "Post-exam recovery and creative output",
+      "summary": "The group shifted from exam-stress to creative project development and high-engagement pop culture discussions.",
+      "detectedChanges": [
+        "Increased focus on feature development for the fitness app; transition from exam-induced anxiety to speculative play."
+      ],
+      "evidence": [
+        "Shobhit discussing fitness app features",
+        "Debates on Featherine's power scaling"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1798011369505",
+      "timestamp": "2026-12-23T07:36:09.505Z",
+      "periodLabel": "2026-12-23",
+      "title": "Technical Collaboration Phase",
+      "summary": "The group moved from post-exam stress venting to active co-development of personal technical projects.",
+      "detectedChanges": [
+        "Shift in focus from academic anxiety to technical productivity."
+      ],
+      "evidence": [
+        "Uchiha_Sasuke: 'Card design krunga toh usme kaam ayega'",
+        "Shobhit: 'fitness wale app ka theme... solo lvl ka system jaisa banau'"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1797959028447",
+      "timestamp": "2026-12-22T17:03:48.447Z",
+      "periodLabel": "2026-12-22",
+      "title": "Shared Stress and Procrastination",
+      "summary": "The group moved from intense exam-focused questioning to communal procrastination via screen sharing.",
+      "detectedChanges": [
+        "Shift from individual panic to collaborative distraction."
+      ],
+      "evidence": [
+        "Shobhit: 'padhne ke bajaye'"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1797937407511",
+      "timestamp": "2026-12-22T11:03:27.510Z",
+      "periodLabel": "2026-12-22 11:03",
+      "title": "Technical Focus vs. Social Friction",
+      "summary": "Members engaged in productive UI development while concurrently arguing over movie spoilers and social boundaries, culminating in BlackDragonGod's departure.",
+      "detectedChanges": [
+        "Member loss (BlackDragonGod)",
+        "Transition from exam panic to collaborative project competition"
+      ],
+      "evidence": [
+        "BlackDragonGod left the server",
+        "Shobhit proposed UI building competition"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1797915785605",
+      "timestamp": "2026-12-22T05:03:05.605Z",
+      "periodLabel": "2026-12-21 to 2026-12-22",
+      "title": "Pre-Exam Peak Stress",
+      "summary": "The group moved from general chatter into intensive study coordination for Physics and Chemistry exams, characterized by high-volume venting and bot-mediated banter.",
+      "detectedChanges": [
+        "Shift in focus from Chemistry to Physics syllabus; temporary cessation of bot interaction during overnight hours."
+      ],
+      "evidence": [
+        "Messages from Shobhit: 'Physics ka syllabus heavy hai'"
+      ],
+      "confidence": "High"
+    },
+    {
+      "id": "tl-1797915551784",
+      "timestamp": "2026-12-22T04:59:11.783Z",
+      "periodLabel": "2026-12-20 evening to night",
+      "title": "Pre-Exam Burnout & Nighttime Resignation",
+      "summary": "Members faced intense anxiety ahead of upcoming chemistry and physics exams, leading to a late-night study session that dissolved into mutual venting, swearing off studying, and going to sleep.",
+      "detectedChanges": [
+        "Shift from structured emergency planning to complete burnout and surrender ('nhi padhna', 'sope ja raha hu')"
+      ],
+      "evidence": [
+        "Shobhit: 'Socha tha 50+ layunga avi lag ra fail hu'",
+        "Arjun: 'Maa chudaye paper... Nhi padhna'"
+      ],
+      "confidence": "High"
+    }
+  ],
+  "researchLog": [
+    {
+      "id": "rl-1798189439526-lph8",
+      "timestamp": "2026-12-25T09:03:59.526Z",
+      "type": "hypothesis",
+      "statement": "The peer group intensifies informal chat banter as an immediate emotional counterweight to impending board examination stress.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Rapid transition from panic over physics exams to laughing emoji floods and snake jokes in #general."
+      ],
+      "limitations": "Does not capture offline conversations or study group voice calls."
+    },
+    {
+      "id": "rl-1798182193776-qww6",
+      "timestamp": "2026-12-25T07:03:13.776Z",
+      "type": "hypothesis",
+      "statement": "The group treats the bot as an extension of their social hierarchy, using it for both validation and as a buffer for social tension.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Shobhit laughing at Uchiha_Sasuke fighting with the bot"
+      ],
+      "limitations": "Subjective interpretation of bot interaction sentiment"
+    },
+    {
+      "id": "rl-1798178576209-whn2",
+      "timestamp": "2026-12-25T06:02:56.209Z",
+      "type": "hypothesis",
+      "statement": "The group uses 'nagging' as a way to validate that everyone is under equal academic pressure.",
+      "status": "supported",
+      "confidence": "Medium",
+      "evidence": [
+        "Papa hu Duniya ka questioning Shobhit's study duration"
+      ],
+      "limitations": "Sample size is small."
+    },
+    {
+      "id": "rl-1798174960128-4m2n",
+      "timestamp": "2026-12-25T05:02:40.127Z",
+      "type": "hypothesis",
+      "statement": "The group maintains connection during high-pressure periods by creating 'distraction narratives'.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "The transition from discussing school exams to viral trophy incidents."
+      ],
+      "limitations": "Small message sample size."
+    },
+    {
+      "id": "rl-1798135818746-itd2",
+      "timestamp": "2026-12-24T18:10:18.746Z",
+      "type": "hypothesis",
+      "statement": "The peer group uses casual event planning as a psychological coping mechanism to distract from impending academic examinations.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Extensive debate on farewell parties while physics exams are days away."
+      ],
+      "limitations": "Limited visibility into offline conversations."
+    },
+    {
+      "id": "rl-1798119784052-cph3",
+      "timestamp": "2026-12-24T13:43:04.051Z",
+      "type": "hypothesis",
+      "statement": "The group uses administrative tasks like exam registration as conversational tethers during intense study periods.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Quick pivot from study distraction talk to GUJCET/CUET dates and fees."
+      ],
+      "limitations": "Based on a single scan window of messaging activity."
+    },
+    {
+      "id": "rl-1798118288317-z4vo",
+      "timestamp": "2026-12-24T13:18:08.317Z",
+      "type": "hypothesis",
+      "statement": "Server activity pauses predictably during specific academic milestones and holiday gaps while retaining core interpersonal dynamics in memory.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Zero new messages during Shobhit's exam week."
+      ],
+      "limitations": "Relies on historical memory context regarding the exam schedule."
+    },
+    {
+      "id": "rl-1798118191344-40qh",
+      "timestamp": "2026-12-24T13:16:31.344Z",
+      "type": "hypothesis",
+      "statement": "Server activity pauses predictably during specific academic milestones and holiday gaps while retaining core interpersonal dynamics in memory.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Zero new messages during current scan alongside pending physics exam context."
+      ],
+      "limitations": "Limited sample size of inactive windows."
+    },
+    {
+      "id": "rl-1798118136173-4zkp",
+      "timestamp": "2026-12-24T13:15:36.172Z",
+      "type": "hypothesis",
+      "statement": "The group uses bot configuration as a persistent instrument for maintaining internal social hierarchy and jokes.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Shobhit actively configuring Doodle to taunt Papa hu Duniya ka about pre-board scores."
+      ],
+      "limitations": "Observed primarily in text channel #general."
+    },
+    {
+      "id": "rl-1798115273882-8z5x",
+      "timestamp": "2026-12-24T12:27:53.881Z",
+      "type": "hypothesis",
+      "statement": "The group uses bot configuration as a persistent instrument for maintaining internal social hierarchy and jokes.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Shobhit training Doodle to automatically mock Sugamjeet about his three-subject failure."
+      ],
+      "limitations": "Limited sample of messages in this scan window."
+    },
+    {
+      "id": "rl-1798114633160-xzfk",
+      "timestamp": "2026-12-24T12:17:13.159Z",
+      "type": "hypothesis",
+      "statement": "The group uses multi-bot interactions to generate artificial friction and entertainment during downtime.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Continuous commands to prompt roast battles between Doodle and Vyom in #general."
+      ],
+      "limitations": "Observed primarily in #general."
+    },
+    {
+      "id": "rl-1798096287750-fj10",
+      "timestamp": "2026-12-24T07:11:27.750Z",
+      "type": "hypothesis",
+      "statement": "Server activity fluctuates in sync with academic milestones and offline commitments.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Zero new messages during current scan interval while historical data indicates intensive study cycles."
+      ],
+      "limitations": "Lack of new communication data prevents testing short-term fluctuations."
+    },
+    {
+      "id": "rl-1798096255057-j2n1",
+      "timestamp": "2026-12-24T07:10:55.056Z",
+      "type": "hypothesis",
+      "statement": "The peer group uses bot customization as a creative outlet to reinforce internal server lore and shared jokes.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Shobhit successfully programmed Doodle to reply with 'ahhhhhhhhhhhhhhhhhhhhhttttttttttttttttttt'."
+      ],
+      "limitations": "Limited to bot-user interactions in #general."
+    },
+    {
+      "id": "rl-1798032984253-a2zq",
+      "timestamp": "2026-12-23T13:36:24.251Z",
+      "type": "hypothesis",
+      "statement": "The group uses mythological scaling to resolve potentially infinite and circular debates about anime characters, maintaining the conversational 'play' without letting it become monotonous.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Uchiha_Sasuke using 'Krishna' and 'Hanuman' to effectively end the scaling debate"
+      ],
+      "limitations": "Small sample size of debate types."
+    },
+    {
+      "id": "rl-1798011369505-idk0",
+      "timestamp": "2026-12-23T07:36:09.505Z",
+      "type": "hypothesis",
+      "statement": "The group uses shared technical hobbies as a core pillar for relationship maintenance during periods of low academic pressure.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "The rapid transition from exam stress to collaborative UI/hardware work."
+      ],
+      "limitations": "Only covers the developer subset of the group."
+    },
+    {
+      "id": "rl-1797959028447-okua",
+      "timestamp": "2026-12-22T17:03:48.447Z",
+      "type": "hypothesis",
+      "statement": "The group utilizes 'co-procrastination' as a primary defense mechanism against academic burnout.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Shobhit admitting to watching videos instead of studying while with peers"
+      ],
+      "limitations": "Requires more longitudinal data to confirm if this leads to lower academic performance."
+    },
+    {
+      "id": "rl-1797937407511-csef",
+      "timestamp": "2026-12-22T11:03:27.510Z",
+      "type": "discovery",
+      "statement": "The group uses 'spoiler warfare' and 'threats of departure' as primary drivers for social friction within an otherwise collaborative technical framework.",
+      "status": "supported",
+      "confidence": "Medium",
+      "evidence": [
+        "BlackDragonGod threat and exit",
+        "Papa hu Duniya ka's persistent spoiling"
+      ],
+      "limitations": "Does not explain the underlying emotional trigger for the spoiler behavior."
+    },
+    {
+      "id": "rl-1797915785605-05hk",
+      "timestamp": "2026-12-22T05:03:05.605Z",
+      "type": "hypothesis",
+      "statement": "The peer group uses profanity and mutual mocking as an emotional regulation mechanism for academic stress.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Frequent pairing of academic stress declarations with vulgar retorts"
+      ],
+      "limitations": "Self-reported stress isn't objective."
+    },
+    {
+      "id": "rl-1797915551784-eule",
+      "timestamp": "2026-12-22T04:59:11.783Z",
+      "type": "hypothesis",
+      "statement": "The peer group uses heavy profanity and mutual mocking as an emotional regulation mechanism to cope with high-stakes academic stress.",
+      "status": "supported",
+      "confidence": "High",
+      "evidence": [
+        "Simultaneous venting by Shobhit, Arjun, and Papa hu Duniya ka regarding exam failure followed by shared laughter and jokes."
+      ],
+      "limitations": "Emotional tone can be difficult to separate entirely from genuine distress without direct surveying."
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-1798189439526",
+      "createdAt": "2026-12-25T09:03:59.526Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 162,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 162
+        }
+      ],
+      "executiveSummary": "The group convened in #general to cope with upcoming pre-board physics exams and post-exam practical vivas through high-volume emoji spam, banter about snakes and anatomical jokes, and collaborative procrastination. Uchiha_Sasuke and Papa hu Duniya ka expressed acute stress over upcoming academic milestones, while Shobhit surfaced briefly amidst his intense study schedule. The server maintains its signature coping mechanism of mixing intense exam anxiety with absurd humor and bot interactions.",
+      "insights": [
+        {
+          "title": "Exam Anxiety Mitigated Through Absurd Escalating Humor",
+          "category": "psychological_pattern",
+          "targetMember": "Group",
+          "observation": "OBSERVATION: Papa hu Duniya ka and Uchiha_Sasuke rapidly spiraled from discussing physics exam stress into long chains of laughing emojis, anatomical jokes about snakes, and teasing Shobhit for studying intensely.",
+          "pattern": "PATTERN: When academic pressure spikes, the group increases emoji flooding and surreal/crude banter as a collective decompression valve.",
+          "evidence": [
+            "Papa hu Duniya ka: 'Book ko pregnant krke hi rahega Aaj' (#general)",
+            "Uchiha_Sasuke: Massive strings of '🤣' reactions and emoji flooding (#general)"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: Humor and hyperbole serve as immediate psychological shields against burnout and helplessness regarding board exams.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Pure boredom or typical adolescent banter during study breaks."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Consistent with prior findings where the group uses distraction narratives and banter to cope with pre-exam stress.",
+          "limitations": "Voice chat sentiment and private DMs are unobserved."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Physics exam panic and upcoming English/Maths practical vivas"
+        ],
+        "insideJokesAndReferences": [
+          "Anatomical jokes about snakes having two dicks",
+          "Teasing Shobhit about impregnating his textbooks"
+        ],
+        "repeatedQuestions": [
+          "Kya hua (What happened)"
+        ],
+        "misunderstandings": [
+          "Confusion over whether physics exams are in coaching or school"
+        ]
+      },
+      "limitations": "Scan window is limited to text messages in #general; voice channels and DMs remain unobserved."
+    },
+    {
+      "id": "rep-1798182193776",
+      "createdAt": "2026-12-25T07:03:13.776Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.1-flash-lite",
+      "newMessagesCount": 81,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 81
+        }
+      ],
+      "executiveSummary": "The server remains heavily focused on exam preparation and technical collaboration between Shobhit and Uchiha_Sasuke regarding their fitness app. The group uses competitive academic banter and bot-interaction pranks as a social release mechanism to manage high-stress study periods.",
+      "insights": [
+        {
+          "title": "Academic Pressure Coping",
+          "category": "group_dynamics",
+          "targetMember": "Group",
+          "observation": "Members exchange curriculum-specific advice (modern physics, semiconductor) while simultaneously engaging in repetitive, high-energy bot interactions.",
+          "pattern": "Using academic anxiety as a catalyst for high-frequency social engagement.",
+          "evidence": [
+            "Uchiha_Sasuke guiding Arjun on physics chapters",
+            "Shobhit and Uchiha_Sasuke utilizing 'ahhhhttttt' as a stress-response phrase"
+          ],
+          "possibleInterpretation": "Academic pressure is mitigated by forming 'solidarity through shared study strategies' and playful distractions.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Simple habit-forming communication style"
+          ],
+          "historicalComparison": "Consistent with previous findings regarding the use of 'distraction narratives' to cope with burnout.",
+          "limitations": "Lack of data on offline interactions."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Physics syllabus strategy",
+          "Video-based UI integration"
+        ],
+        "insideJokesAndReferences": [
+          "ahhhhttttt (stress response)",
+          "29 marks (academic failure meme)"
+        ],
+        "repeatedQuestions": [
+          "How to integrate call features in UI"
+        ],
+        "misunderstandings": [
+          "Doodle bot's tagging logic misunderstood as a bug by the users"
+        ]
+      },
+      "limitations": "Data limited to #general channel text messages; lack of visibility into private DMs where more technical collaboration may occur."
+    },
+    {
+      "id": "rep-1798178576209",
+      "createdAt": "2026-12-25T06:02:56.209Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.1-flash-lite",
+      "newMessagesCount": 10,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 10
+        }
+      ],
+      "executiveSummary": "The server remains in a high-stress academic state as members approach physics exams, leading to brief, semi-confrontational interactions. Shobhit continues to focus on study completion, while Papa hu Duniya ka attempts to disrupt this focus through social engagement with the Doodle bot.",
+      "insights": [
+        {
+          "title": "Bot-Mediated Social Interaction",
+          "category": "group_dynamics",
+          "targetMember": "Shobhit",
+          "observation": "Papa hu Duniya ka used the bot to communicate with Shobhit, and the bot responded with a pre-configured, informal, and vulgar retort.",
+          "pattern": "Using the bot as an intermediary for social signaling and banter.",
+          "evidence": [
+            "Doodle bot reply: 'Reply: kya hai be lode'"
+          ],
+          "possibleInterpretation": "The bot is acting as an extension of the owner's (Shobhit) personality and communication style to maintain distance while engaged in study.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "It is a pre-programmed automated response triggered by specific user interactions."
+          ],
+          "historicalComparison": "Aligns with previous reports of using bot configuration to maintain server lore.",
+          "limitations": "Direct voice context is absent."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Physics exam preparation status"
+        ],
+        "insideJokesAndReferences": [
+          "Doodle bot as a social proxy"
+        ],
+        "repeatedQuestions": [
+          "How much are you studying?"
+        ],
+        "misunderstandings": []
+      },
+      "limitations": "Limited message count (10) restricts analysis of broader group sentiment."
+    },
+    {
+      "id": "rep-1798174960127",
+      "createdAt": "2026-12-25T05:02:40.127Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.1-flash-lite",
+      "newMessagesCount": 19,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 19
+        }
+      ],
+      "executiveSummary": "The server remains a space for academic procrastination and casual banter, with members discussing pop culture (Big Boss/MC Stan drama) to offset the stress of imminent exams. Uchiha_Sasuke and Shobhit continue their technical collaboration, while the group maintains its supportive, albeit mocking, tone regarding exam pressures.",
+      "insights": [
+        {
+          "title": "Procrastination through Pop-Culture",
+          "category": "group_dynamics",
+          "targetMember": "Group",
+          "observation": "Members engaged in a detailed discussion about Bigg Boss and MC Stan's trophy controversy, a common pattern for shifting focus away from impending studies.",
+          "pattern": "Group members use trending pop-culture drama as a 'social anchor' during high-stress periods like board exam preparations.",
+          "evidence": [
+            "Papa hu Duniya ka detailed narration of the MC Stan trophy incident in #general"
+          ],
+          "possibleInterpretation": "The group uses trivial, viral drama to regulate collective anxiety, allowing for a shared diversion that doesn't require deep intellectual effort.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Genuine interest in viral content, unrelated to academic stress."
+          ],
+          "historicalComparison": "Aligns with previous observations of the group using non-academic topics as buffers during exam cycles.",
+          "limitations": "Does not account for individual private interests in the topic."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Technical feedback on UI components",
+          "Exam status check-ins"
+        ],
+        "insideJokesAndReferences": [
+          "29 marks",
+          "qazi op"
+        ],
+        "repeatedQuestions": [
+          "Exams occurring",
+          "Status of technical projects"
+        ],
+        "misunderstandings": [
+          "None"
+        ]
+      },
+      "limitations": "Scan is limited to 19 messages; cannot capture potential private DMs or voice chat interactions occurring during the same period."
+    },
+    {
+      "id": "rep-1798135818746",
+      "createdAt": "2026-12-24T18:10:18.746Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 567,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 507
+        },
+        {
+          "channelId": "1585553409929511026",
+          "channelName": "model_training",
+          "messageCount": 60
+        }
+      ],
+      "executiveSummary": "During this scan window, members Shobhit, Papa hu Duniya ka, and BlackDragonGod engaged in animated discussions spanning upcoming farewell parties, exam pressures, and viral Instagram livestream records. Shobhit continued testing Doodle bot's boundaries and roasting capabilities, while also discussing study focus and physics preparation. The conversation highlights the classic tension between impending board exams and social distractions among the peer group.",
+      "insights": [
+        {
+          "title": "Farewell Social Anxiety vs. Avoidance",
+          "category": "psychological_pattern",
+          "targetMember": "BlackDragonGod",
+          "observation": "OBSERVATION: BlackDragonGod expressed reluctance to attend school farewell events, citing laziness, dislike for crowds, and social awkwardness around girls.",
+          "pattern": "PATTERN: Pre-event avoidance and self-isolation when faced with formal social gatherings.",
+          "evidence": [
+            "BlackDragonGod in #general: 'me nhi jata in sab me... bcz first vahan ladkiyan hongi... aur me aaj tak kahin gya hi nhi'"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: Social apprehension or discomfort in large, mixed-gender institutional settings.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Genuine introversion and preference for solitary downtime over school events."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Aligns with his previous pattern of withdrawing from server interactions during conflict.",
+          "limitations": "Limited context on offline social circle beyond online statements."
+        },
+        {
+          "title": "Using Bot Customization as a Social Anchor",
+          "category": "group_dynamics",
+          "targetMember": "Shobhit",
+          "observation": "OBSERVATION: Shobhit frequently tests Doodle bot with roast commands and specific number prompts (#general / #model_training).",
+          "pattern": "PATTERN: Using interactive AI bots as a proxy entertainment source during study breaks.",
+          "evidence": [
+            "Shobhit in #model_training: 'doodle roast lassi'",
+            "Shobhit in #model_training: 'doodle bolo 67'"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: Seeking low-stakes, highly controllable social stimulation while managing study burnout.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Testing bot capabilities and prompt adherence."
+          ],
+          "historicalComparison": "Consistent with Shobhit's established role as a primary bot prompter and developer hobbyist.",
+          "limitations": "None."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Planning post-board farewell parties",
+          "Physics exam preparation strategies"
+        ],
+        "insideJokesAndReferences": [
+          "Doodle bot roasts",
+          "Lassi's social avoidance",
+          "David Goggins stay hard references"
+        ],
+        "repeatedQuestions": [
+          "Kab jara Mumbai / event details"
+        ],
+        "misunderstandings": [
+          "Confusion over whether farewell happens before or after board exams."
+        ]
+      },
+      "limitations": "Observations are limited to text chat in #general and #model_training during a single afternoon scan window."
+    },
+    {
+      "id": "rep-1798119784051",
+      "createdAt": "2026-12-24T13:43:04.051Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 173,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 171
+        },
+        {
+          "channelId": "1585553409929511026",
+          "channelName": "model_training",
+          "messageCount": 2
+        }
+      ],
+      "executiveSummary": "Shobhit, Papa hu Duniya ka, and Uchiha_Sasuke engaged in a lively chat session covering GUJCET exam registrations, CUET costs, and testing Doodle's built-in bot safety filters regarding roasting its owner. Shobhit attempted to test Doodle's memory of server lore while struggling with study distractions ahead of his December 26th physics exam. The group shared lighthearted frustration regarding competitive exam timelines extending into June.",
+      "insights": [
+        {
+          "title": "Bot Roast Filter Failure and Owner Teasing",
+          "category": "group_dynamics",
+          "targetMember": "Shobhit",
+          "observation": "OBSERVATION: Shobhit attempted to configure Doodle to prevent it from roasting its owner, but Doodle still roasted him when prompted by Papa hu Duniya ka.",
+          "pattern": "PATTERN: The group actively tests and exploits bot permission filters as a source of humor and entertainment.",
+          "evidence": [
+            "Papa hu Duniya ka: 'Doodle Roast Shobhit'",
+            "Shobhit: 'abe maine feature dala tha isme owner ko roast nhi karna ye sala josh josh mai boldeta hai'"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: Bot logic limitations create emergent comedic moments that the group leverages to tease the server owner.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "The prompt constraints in Doodle's instruction set occasionally override safety guards when triggered directly by other users."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Aligns with prior findings that the group uses bot configuration as a persistent instrument for maintaining internal social hierarchy and jokes.",
+          "limitations": "Bot codebase access is external to chat observation."
+        },
+        {
+          "title": "Entrance Exam Schedule Anxiety",
+          "category": "psychological_pattern",
+          "targetMember": "Group",
+          "observation": "OBSERVATION: Members expressed dismay upon realizing that CUET and entrance exam timelines extend into June, cutting into post-board vacation time.",
+          "pattern": "PATTERN: Group members vent shared frustration over overlapping academic schedules and registration deadlines.",
+          "evidence": [
+            "Papa hu Duniya ka: 'Me thori bahut enjoyment Krna chahta Uski maa nhi chodni'",
+            "Shobhit: 'boards wgera mai gand marai aur kyu tapda re'"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: High academic pressure combined with extended testing periods leads to collective venting about lost leisure time.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Exaggerated expressions of frustration are a normal conversational style within this peer group."
+          ],
+          "historicalComparison": "Consistent with previous observations of pre-exam burnout and anxiety regarding academic milestones.",
+          "limitations": "Focuses primarily on emotional venting rather than long-term coping mechanisms."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "GUJCET and CUET registration deadlines and application fees",
+          "Bot filter testing regarding owner roasting"
+        ],
+        "insideJokesAndReferences": [
+          "Doodle roasting Shobhit despite owner filters",
+          "29 marks pre-board score joke"
+        ],
+        "repeatedQuestions": [
+          "Exam dates and registration timelines"
+        ],
+        "misunderstandings": [
+          "Doodle temporarily confused user aliases during memory recall prompt."
+        ]
+      },
+      "limitations": "Scan window is limited to text interactions in #general without visibility into external voice channels or private study sessions."
+    },
+    {
+      "id": "rep-1798118288317",
+      "createdAt": "2026-12-24T13:18:08.317Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 0,
+      "channelsScanned": [],
+      "executiveSummary": "During this scan window, no new messages were recorded in the server, indicating a temporary quiet period likely due to ongoing offline commitments and exam preparations (such as Shobhit's upcoming physics exam on December 26th). Group memory remains robust around recent academic milestones, including pre-board scores and bot customisation jokes. Interpersonal dynamics remain stable with established behavioral patterns preserved in server state.",
+      "insights": [
+        {
+          "title": "Dormant Period Alignment with Exam Schedules",
+          "category": "group_dynamics",
+          "targetMember": "Group",
+          "observation": "OBSERVATION: Zero new messages were recorded during this scan window.",
+          "pattern": "PATTERN: Server activity routinely drops to zero during intensive study and exam periods (such as Shobhit's upcoming physics exam on December 26th).",
+          "evidence": [
+            "NEW UNSCANNED MESSAGES COUNT: 0"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: Members are actively offline studying for pre-board and final examinations or resting.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Members may have migrated temporarily to private DMs or alternative communication platforms."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Matches previous observations that server activity pauses predictably during specific academic milestones.",
+          "limitations": "Absence of real-time chat data prevents direct observation of ongoing offline conversations."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [],
+        "insideJokesAndReferences": [
+          "29 marks 🤡 spam",
+          "Sugamjeet's three-subject failure hat-trick",
+          "ahhhhhhhhhhhhhhhhhhhhhttttttttttttttttttt bot trigger"
+        ],
+        "repeatedQuestions": [],
+        "misunderstandings": []
+      },
+      "limitations": "Scan window contained 0 new messages, limiting behavioral analysis exclusively to historical memory synthesis and existing baseline profiles."
+    },
+    {
+      "id": "rep-1798118191344",
+      "createdAt": "2026-12-24T13:16:31.344Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 0,
+      "channelsScanned": [],
+      "executiveSummary": "During this scan window, no new Discord messages were recorded, resulting in a stable server state focused entirely on pre-existing memories and internal lore. Group dynamics remain anchored around recent academic milestones, specifically pre-board exam scores and peer teasing regarding academic setbacks. The server continues to maintain its established culture of playful banter and bot configuration without active real-time interventions.",
+      "insights": [
+        {
+          "title": "Dormant Scan Window and Memory Reliance",
+          "category": "group_dynamics",
+          "targetMember": "Group",
+          "observation": "OBSERVATION: Zero new unscanned messages were recorded during this scan window.",
+          "pattern": "PATTERN: Periodic lulls in server activity between active conversation bursts.",
+          "evidence": [
+            "NEW UNSCANNED MESSAGES COUNT: 0"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: Members are likely occupied with offline commitments, holiday breaks, or exam preparations.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Members may have moved conversations to direct messages or alternative platforms temporarily."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Consistent with prior periods of low academic pressure or offline breaks.",
+          "limitations": "Absence of active message logs restricts real-time behavioural updates."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Solo Leveling fitness app UI/UX design"
+        ],
+        "insideJokesAndReferences": [
+          "Papa hu Duniya ka's 29 math pre-board marks",
+          "Sugamjeet's three-subject failure hat-trick",
+          "Shobhit's bot trigger 'ahhhhhhhhhhhhhhhhhhhhhttttttttttttttttttt'"
+        ],
+        "repeatedQuestions": [],
+        "misunderstandings": []
+      },
+      "limitations": "Zero new messages were available in this scan window, restricting analysis entirely to pre-existing server memory and historical member profiles without fresh conversational context."
+    },
+    {
+      "id": "rep-1798118136172",
+      "createdAt": "2026-12-24T13:15:36.172Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 127,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 127
+        }
+      ],
+      "executiveSummary": "During this scan window, Shobhit and Uchiha_Sasuke engaged in technical discussions about prompt injection and UI building, while Papa hu Duniya ka engaged in an intense, humorous roast battle with the Doodle bot regarding his 29-mark math pre-board score. Uchiha_Sasuke poked fun at the bot's relentless roasting, leading to a playful group dynamic where bot customization is weaponized for peer banter.",
+      "insights": [
+        {
+          "title": "Weaponized Bot Configuration for Social Hierarchy",
+          "category": "group_dynamics",
+          "targetMember": "Group",
+          "observation": "OBSERVATION: Shobhit demonstrated how he used prompt injection to bypass censorship on Doodle so the bot could aggressively tease Papa hu Duniya ka about his 29-mark math score.",
+          "pattern": "PATTERN: The group uses bot behavior modification as an active tool to perpetuate internal server memes and playfully pressure peers about academic performance.",
+          "evidence": [
+            "Shobhit in #general: 'wo to mai prompt injection se kardiya wrna mera antigravity nhi krne deta'",
+            "Doodle in #general: 'Arrey 29 marks sunke toh yaad aaya, Papa hu Duniya ka ka math pre-board ka score 29 tha!'"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: Bot customization serves as both a technical sandbox and a social weapon to maintain playful dominance during stressful academic periods.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "The bot interactions might be pure entertainment without deeper social intent."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Consistent with prior memory showing Shobhit configuring Doodle to target peers and reinforce server lore.",
+          "limitations": "Voice channel interactions and private DMs are not visible."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Physics exam anxiety",
+          "Prompt engineering and UI development"
+        ],
+        "insideJokesAndReferences": [
+          "29 marks math pre-board score",
+          "Sugamjeet's three-subject hat-trick failure",
+          "Doodle's relentless roasting script"
+        ],
+        "repeatedQuestions": [
+          "Kya chutiya Banda hai tu"
+        ],
+        "misunderstandings": [
+          "Brief confusion over whether Vyom or Papa hu Duniya ka initiated insults toward the bot."
+        ]
+      },
+      "limitations": "Scan is restricted to text messages in #general; voice communications and direct messages are unavailable."
+    },
+    {
+      "id": "rep-1798115273881",
+      "createdAt": "2026-12-24T12:27:53.881Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 7,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 5
+        },
+        {
+          "channelId": "1585553409929511026",
+          "channelName": "model_training",
+          "messageCount": 2
+        }
+      ],
+      "executiveSummary": "During this scan window, Uchiha_Sasuke and Papa hu Duniya ka engaged in playful, profanity-laced banter in #general, dismissing bots like Doodle and Vyom. Meanwhile, in #model_training, Shobhit instructed Doodle to permanently store and use Sugamjeet's failure in three subjects (maths, physics, chemistry) as an ongoing trolling mechanism.",
+      "insights": [
+        {
+          "title": "Weaponization of Bot Memory for Peer Teasing",
+          "category": "group_dynamics",
+          "targetMember": "Shobhit",
+          "observation": "OBSERVATION: Shobhit explicitly instructed Doodle in #model_training to permanently save Sugamjeet's three-subject failure (maths, physics, chemistry) into memory to continuously troll him.",
+          "pattern": "PATTERN: Leveraging bot infrastructure as an extension of peer banter and inside jokes.",
+          "evidence": [
+            "Shobhit in #model_training: 'doodle sabe this in memory sugamjeet three subject mai fail tha hat trick mari thi...'"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: The group uses automated tools to sustain running gags and playful bullying regarding academic setbacks.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Purely comedic exaggeration intended for bot interaction testing."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Aligns with prior patterns of customizing Doodle to reinforce server lore and jokes.",
+          "limitations": "Sugamjeet was not present during this specific interaction to react."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Trolling Sugamjeet over his triple-subject failure"
+        ],
+        "insideJokesAndReferences": [
+          "Sugamjeet's hat-trick failure in maths, physics, and chemistry"
+        ],
+        "repeatedQuestions": [],
+        "misunderstandings": []
+      },
+      "limitations": "Small scan window with only 7 messages across two channels, providing limited contextual depth beyond ongoing running jokes."
+    },
+    {
+      "id": "rep-1798115173911",
+      "createdAt": "2026-12-24T12:26:13.911Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "groq:openai/gpt-oss-120b",
+      "newMessagesCount": 70,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 65
+        },
+        {
+          "channelId": "1585553409929511026",
+          "channelName": "model_training",
+          "messageCount": 5
+        }
+      ],
+      "executiveSummary": "The latest scan captured a high‑energy roast battle centered on Shobhit's recent math pre‑board score, with heavy profanity and playful insults exchanged between Papa hu Duniya ka, Uchiha_Sasuke, and the Doodle bot. Concurrently, Uchiha pursued a technical discussion about adding a custom LLM feature, showing the group’s blend of humor and collaborative tinkering.",
+      "insights": [
+        {
+          "title": "Bot‑mediated Roast Amplifies Group Cohesion",
+          "category": "group_dynamics",
+          "targetMember": "Group",
+          "observation": "OBSERVATION: Doodle repeatedly joined the profanity‑heavy roast of Shobhit, echoing insults and escalating the exchange.",
+          "pattern": "PATTERN: The bot is consistently used as a catalyst for humorous conflict, reinforcing shared norms of teasing.",
+          "evidence": [
+            "12:21:35 Doodle: \"Abe shakal dekhi h apni? ...\"",
+            "12:22:10 Doodle: \"Jal nahi rahi, bhai, teri halat dekh ke hasi aa rahi hai!\"",
+            "12:23:27 Doodle: \"Bhej ke toh dekh, kam se kam woh 4 Maggi khaake brain-fade...\""
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: The group leverages the bot to legitimize profanity, creating a low‑stakes arena for venting academic stress.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Members might be testing bot response limits; the profanity could be incidental rather than intentional cohesion tool."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Matches prior findings that the server uses multi‑bot interactions for artificial friction and entertainment.",
+          "limitations": "Only text evidence; no voice or private channel context."
+        },
+        {
+          "title": "Emerging Interest in Custom LLM Integration",
+          "category": "human_behaviour",
+          "targetMember": "Uchiha_Sasuke",
+          "observation": "OBSERVATION: Uchiha repeatedly requested a new LLM feature and voice‑control text capability.",
+          "pattern": "PATTERN: Technical curiosity interspersed with the roast thread, indicating multitasking between humor and collaboration.",
+          "evidence": [
+            "12:18:19 Uchiha: \"Tu bhi bana le ek alag llm\"",
+            "12:20:03 Shobhit: \"ise kya hota\" (question about feature)",
+            "12:20:11 Uchiha: \"Last ke\" (referring to limited memory)",
+            "12:25:37 Uchiha: \"Doo dle loyal nhi h\""
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: Uchiha is exploring Doodle’s extensibility, possibly to improve future roast automation or personal projects.",
+          "confidence": "Medium",
+          "alternativeExplanations": [
+            "The LLM request could be a jest within the roast context rather than a serious development aim."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Aligns with earlier server memory of Shobhit building Dynamic Island UI and collaborating on fitness app, showing ongoing technical experimentation.",
+          "limitations": "No follow‑up messages confirming implementation plans."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [],
+        "insideJokesAndReferences": [],
+        "repeatedQuestions": [],
+        "misunderstandings": []
+      },
+      "limitations": "Observational text analysis only."
+    },
+    {
+      "id": "rep-1798114633159",
+      "createdAt": "2026-12-24T12:17:13.159Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 581,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 532
+        },
+        {
+          "channelId": "1585553409929511026",
+          "channelName": "model_training",
+          "messageCount": 49
+        }
+      ],
+      "executiveSummary": "During this scan window, Shobhit and BlackDragonGod engaged an automated bot roast battle in #general between Doodle and Vyom, another bot created by Jaspreet. The conversation featured heavy banter, references to Jaspreet (also known as BlackDragonGod/Lassi), and comedic exchanges regarding bot logic, error codes, and essay-length responses. Academic stress and exam prep remain a background presence, though the current focus is squarely on bot customization and playful server rivalry.",
+      "insights": [
+        {
+          "title": "Bot Roast Battle Orchestration",
+          "category": "group_dynamics",
+          "targetMember": "Shobhit",
+          "observation": "OBSERVATION: Shobhit and BlackDragonGod repeatedly commanded Doodle and Vyom to execute roast battles against each other, evaluating the length and style of the bots' responses.",
+          "pattern": "PATTERN: Leveraging custom bot integrations to generate entertainment and maintain high server engagement through meta-humor.",
+          "evidence": [
+            "Shobhit: doodle avi roast kro vy om ko (#general)",
+            "BlackDragonGod: vyom roast battle on (#general)"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: The group uses automated bot interactions as a collaborative entertainment medium to sustain engagement during study breaks.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Testing the limits and output formatting of custom bot prompts."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Aligns with prior observations that the peer group uses bot customization as a creative outlet and internal server lore reinforcement.",
+          "limitations": "Only chat logs from #general are evaluated for this window."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Doodle vs Vyom bot roast battle and response formatting length"
+        ],
+        "insideJokesAndReferences": [
+          "Lassi / Jaspreet references",
+          "New Year resolution without profanity",
+          "Vyom as a Wikipedia article / UPSC candidate due to long responses"
+        ],
+        "repeatedQuestions": [],
+        "misunderstandings": []
+      },
+      "limitations": "Scan is limited to recent #general messages around the bot roast event; voice channels and other text channels were not captured."
+    },
+    {
+      "id": "rep-1798096287750",
+      "createdAt": "2026-12-24T07:11:27.750Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 0,
+      "channelsScanned": [],
+      "executiveSummary": "During this scan window, no new messages were recorded in the target server. Consequently, the social landscape remains stable based on existing persistent memory, reflecting previous collaboration on technical projects and academic stress coping mechanisms.",
+      "insights": [
+        {
+          "title": "Dormant Scan Window State",
+          "category": "conversation_intelligence",
+          "targetMember": "Group",
+          "observation": "OBSERVATION: Zero new messages were recorded during the scan timestamp window.",
+          "pattern": "PATTERN: Periodic inactivity between active study and project development cycles.",
+          "evidence": [
+            "NEW UNSCANNED MESSAGES COUNT: 0"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: Members are likely taking a break, focusing on offline studies, or engaging in physical activities.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Server members might be communicating via direct messages or alternative platforms."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Matches prior baseline periods of low engagement between intense academic/project pushes.",
+          "limitations": "Complete absence of raw message data prevents any real-time behavioral updates."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [],
+        "insideJokesAndReferences": [],
+        "repeatedQuestions": [],
+        "misunderstandings": []
+      },
+      "limitations": "There were 0 new messages in this scan window, restricting analysis entirely to pre-existing server memory and previous behavioral profiles."
+    },
+    {
+      "id": "rep-1798096255056",
+      "createdAt": "2026-12-24T07:10:55.056Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 291,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 275
+        },
+        {
+          "channelId": "1585553409929511026",
+          "channelName": "model_training",
+          "messageCount": 16
+        }
+      ],
+      "executiveSummary": "During this scan window, Shobhit, Papa hu Duniya ka, and Uchiha_Sasuke engaged in playful banter involving academic stress over pre-board exams, food milestones (such as consuming 4 packets of Maggi), and fitness achievements like plank workouts. Shobhit successfully trained the Doodle bot to reply with 'ahhhhhhhhhhhhhhhhhhhhhttttttttttttttttttt' whenever a dangerous topic is raised, highlighting ongoing collaborative interaction with bot mechanics and local AI models like 'Vyom'.",
+      "insights": [
+        {
+          "title": "Bot Conditioning and Meme Integration",
+          "category": "conversation_intelligence",
+          "targetMember": "Shobhit",
+          "observation": "OBSERVATION: Shobhit actively tested and successfully trained Doodle to respond with 'ahhhhhhhhhhhhhhhhhhhhhttttttttttttttttttt' upon detecting intense or dangerous statements.",
+          "pattern": "PATTERN: Members treat the bot as an interactive canvas, embedding inside jokes directly into its persistent memory rules.",
+          "evidence": [
+            "Shobhit: Jab vi koi khtrnak chig bole to reply mai ye likhna ahhhhhhhhhhhhhhhhhhhhhttttttttttttttttttt (#general)"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: Reinforces group bonding through shared linguistic memes embedded directly into bot automation.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Purely for comedic novelty during a casual chat session."
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Continues the established pattern of treating Doodle as an extension of the friend group rather than a utility tool.",
+          "limitations": "Does not reflect official bot utility metrics, purely conversational engagement."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Math pre-board exam marks ( Vivek got 30, Papa hu Duniya ka got 29)",
+          "Plank workout progression records",
+          "Vyom offline AI verification feature"
+        ],
+        "insideJokesAndReferences": [
+          "ahhhhhhhhhhhhhhhhhhhhhttttttttttttttttttt (new custom Doodle trigger response)",
+          "Brahmachari Lassi (Jaspreet)",
+          "Bas kar kitna padhega"
+        ],
+        "repeatedQuestions": [
+          "Kya hai / WP dekh"
+        ],
+        "misunderstandings": [
+          "Confusions regarding whether Shobhit was actually studying or working on his fitness website."
+        ]
+      },
+      "limitations": "Scan is limited to text logs in #general and #model_training without voice channel context."
+    },
+    {
+      "id": "rep-1798032984251",
+      "createdAt": "2026-12-23T13:36:24.251Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.1-flash-lite",
+      "newMessagesCount": 175,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 175
+        }
+      ],
+      "executiveSummary": "The server remains a hub for technical collaboration and intense anime/mythological debate, serving as a primary coping mechanism for academic stress. Shobhit and Uchiha_Sasuke continue to bond over software development and 'versus' power-scaling scenarios, using Doodle as a mediator and fact-checker. Social friction is currently low, with members effectively redirecting potential conflicts into playful debates.",
+      "insights": [
+        {
+          "title": "Mythological Scaling as a Conflict Defuser",
+          "category": "group_dynamics",
+          "targetMember": "Uchiha_Sasuke",
+          "observation": "Uchiha_Sasuke introduced mythological figures (Krishna, Hanuman, Shiva) to win power-scaling arguments against fictional characters.",
+          "pattern": "Using 'God-tier' scaling to abruptly end speculative debates that were becoming repetitive.",
+          "evidence": [
+            "Uchiha_Sasuke: 'Featherine vs Krishna ☠️'",
+            "Uchiha_Sasuke: 'Vs shiv ji'"
+          ],
+          "possibleInterpretation": "Using absurdity or 'ultimate' trump cards to maintain the fun, playful tone and prevent the debate from becoming tiresome or overly serious.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Genuine interest in exploring the limits of fictional power hierarchies."
+          ],
+          "historicalComparison": "Aligns with the 'spoiler warfare' trend, showing a preference for high-stakes, dramatic social engagement.",
+          "limitations": "Does not account for religious sensitivity which remains unexpressed."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Featherine Augustus Aurora strength",
+          "Mythological versus Fictional power hierarchy"
+        ],
+        "insideJokesAndReferences": [
+          "Shinra Tensei",
+          "Saitama's training",
+          "Doodle's roast mode"
+        ],
+        "repeatedQuestions": [
+          "Who would win in a fight?",
+          "Is Pain a villain or a hero?"
+        ],
+        "misunderstandings": [
+          "Brief confusion regarding SCP-3812 vs SCP-173."
+        ]
+      },
+      "limitations": "Limited visibility into private DMs between members and voice-channel activity; some technical slang is localized to their project work."
+    },
+    {
+      "id": "rep-1798011369505",
+      "createdAt": "2026-12-23T07:36:09.505Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.1-flash-lite",
+      "newMessagesCount": 337,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 337
+        }
+      ],
+      "executiveSummary": "The server remains a hub for collaborative technical projects and mutual venting, with Shobhit and Uchiha_Sasuke deeply engaged in web development and hardware modification. Academic stress is now secondary to peer-to-peer technical knowledge sharing, with the group maintaining its characteristic use of aggressive humor and profanity as a form of social bonding.",
+      "insights": [
+        {
+          "title": "Normalized Aggressive Communication",
+          "category": "group_dynamics",
+          "targetMember": "Group",
+          "observation": "Members frequently use vulgar threats and insults even when discussing benign technical topics.",
+          "pattern": "High-intensity verbal expression is used to signify closeness and casual rapport.",
+          "evidence": [
+            "Uchiha_Sasuke: 'Gandu h kya'",
+            "Shobhit: 'g maar dunga terko'"
+          ],
+          "possibleInterpretation": "The group uses 'tough' language to counterbalance the vulnerability inherent in peer collaboration or simply as a subcultural norm.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Cultural influence of local slang where vulgarity does not carry intended literal hostility."
+          ],
+          "historicalComparison": "Consistent with previous findings of profanity as an emotional regulation mechanism.",
+          "limitations": "Lacks nuance of voice inflection which might soften or heighten the impact."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Modification of a Dell stylus",
+          "UI development for a fitness app"
+        ],
+        "insideJokesAndReferences": [
+          "Solo Leveling leveling system aesthetic",
+          "Anti-gravity website project"
+        ],
+        "repeatedQuestions": [
+          "How much does it cost?",
+          "Can you send the UI/file?"
+        ],
+        "misunderstandings": [
+          "Uchiha_Sasuke confused about which UI Shobhit had sent previously."
+        ]
+      },
+      "limitations": "The current scan is focused heavily on the two most active developers, missing potentially quieter members of the server who may not be participating in the current technical discussions."
+    },
+    {
+      "id": "rep-1797959028447",
+      "createdAt": "2026-12-22T17:03:48.447Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.1-flash-lite",
+      "newMessagesCount": 893,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 893
+        }
+      ],
+      "executiveSummary": "The server remains a space for high-stakes academic venting and mutual mockery, primarily between Shobhit, Papa hu Duniya ka, and BlackDragonGod. Academic pressure continues to drive 'avoidance behavior,' with members sharing screens and watching content together instead of studying. Interactions remain heavily characterized by coarse language and playful aggression, which serves as a shared emotional regulation mechanism.",
+      "insights": [
+        {
+          "title": "Procrastination as Social Bonding",
+          "category": "human_behaviour",
+          "targetMember": "Group",
+          "observation": "Members admit to watching videos (Techno's videos) and procrastinating instead of studying, often while sharing screens.",
+          "pattern": "Group members use simultaneous digital activities as a way to alleviate the isolation of exam preparation.",
+          "evidence": [
+            "Shobhit: 'padhne ke bajaye' [channel: #general]"
+          ],
+          "possibleInterpretation": "Shared procrastination is a strategy to reduce anxiety by normalizing the avoidance of high-pressure tasks.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Simple lack of self-discipline"
+          ],
+          "historicalComparison": "Consistent with previous observations of coding as avoidance.",
+          "limitations": "Voice context is missing, so the tone of these sessions cannot be confirmed."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "PE exam preparation (PRICE acronym)"
+        ],
+        "insideJokesAndReferences": [
+          "Gandmarwanamasan",
+          "Tuition fees waste roasting"
+        ],
+        "repeatedQuestions": [
+          "Academic terminology for PE"
+        ],
+        "misunderstandings": [
+          "Initial confusion regarding the 'PRICE' acronym in Physical Education"
+        ]
+      },
+      "limitations": "Lack of voice channel logs means the depth of screen-sharing interactions remains inferred."
+    },
+    {
+      "id": "rep-1797937407510",
+      "createdAt": "2026-12-22T11:03:27.510Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.1-flash-lite",
+      "newMessagesCount": 196,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 196
+        }
+      ],
+      "executiveSummary": "The server group continues to exhibit a high-intensity communication style characterized by heavy Hinglish profanity, mutual teasing, and collaborative technical projects. Despite the pressure of impending exams, members like Shobhit and Uchiha_Sasuke are actively working on UI development, using it as a distraction from academic burnout. A minor conflict occurred when BlackDragonGod (Jaspreet/Lassi) left the server following disputes over movie spoilers and 'timeout' demands, which Papa hu Duniya ka exploited for further teasing.",
+      "insights": [
+        {
+          "title": "Banter as Emotional Regulation",
+          "category": "group_dynamics",
+          "targetMember": "Group",
+          "observation": "Members continued to use aggressive language (e.g., 'maa chud gyi', 'bkl') even while discussing technical tasks.",
+          "pattern": "The group maintains intimacy by mirroring each other's aggressive linguistic style during collaborative moments.",
+          "evidence": [
+            "Shobhit: 'isko lund do koi', Papa hu Duniya ka: 'Toh time line ki bhi maa chud gyi'"
+          ],
+          "possibleInterpretation": "The group uses 'tough' language to normalize high-pressure environments, effectively lowering the emotional stakes of their interactions.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Cultural linguistic habits and lack of formal social constraints"
+          ],
+          "historicalComparison": "Consistent with previous findings of profanity as an emotional buffer.",
+          "limitations": "Only digital communication is captured, missing tone and body language."
+        },
+        {
+          "title": "Performative Conflict/Exit",
+          "category": "human_behaviour",
+          "targetMember": "BlackDragonGod",
+          "observation": "BlackDragonGod threatened to leave if his demands for a timeout for others weren't met, eventually following through.",
+          "pattern": "Threatening group departure as a bargaining chip in social disagreements.",
+          "evidence": [
+            "BlackDragonGod: 'nhi diya toh me server hi leave kr dunga'"
+          ],
+          "possibleInterpretation": "The user is seeking validation or control over the group's hierarchy, and the departure may be a temporary 'power move' to force a reaction.",
+          "confidence": "Medium",
+          "alternativeExplanations": [
+            "Genuine annoyance at the constant spoiler/teasing dynamic."
+          ],
+          "historicalComparison": "First observed instance of a member leaving during a disagreement in this cluster.",
+          "limitations": "Contextual reason for leaving is inferred from the immediate spoiler-thread."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "UI competition proposals",
+          "spoiler validity"
+        ],
+        "insideJokesAndReferences": [
+          "antigravity project",
+          "Lassi/Jaspreet nickname"
+        ],
+        "repeatedQuestions": [
+          "Kya banana hai?"
+        ],
+        "misunderstandings": [
+          "Confusion over whether Ant-Man is in Secret Wars"
+        ]
+      },
+      "limitations": "Missing voice channel context, which likely contains the primary social processing of the day's events."
+    },
+    {
+      "id": "rep-1797915785605",
+      "createdAt": "2026-12-22T05:03:05.605Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.1-flash-lite",
+      "newMessagesCount": 1050,
+      "channelsScanned": [
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 817
+        },
+        {
+          "channelId": "1581557738113335322",
+          "channelName": "meeting-plans",
+          "messageCount": 211
+        },
+        {
+          "channelId": "1581557738113335323",
+          "channelName": "off-topic",
+          "messageCount": 22
+        }
+      ],
+      "executiveSummary": "The server remains in a high-stress 'pre-exam' phase where academic anxiety is the dominant driver of interaction. Members like Shobhit and Papa hu Duniya ka rely on extreme Hinglish, mutual venting, and self-deprecating humor to regulate stress, while BlackDragonGod is attempting to maintain a 'no-profanity' streak as a personal resolution. The group remains focused on study planning, resource sharing, and collaborative procrastination.",
+      "insights": [
+        {
+          "title": "Exam-Driven Emotional Regulation",
+          "category": "psychological_pattern",
+          "targetMember": "Group",
+          "observation": "Members frequently pair intense academic discussion with severe self-deprecation ('we're cooked', 'dimaag ka bhang bhosra hora').",
+          "pattern": "High-stakes stressors are met with hyperbolic venting, which functions as a social bonding mechanism.",
+          "evidence": [
+            "Shobhit: 'we're cooked', 'Dimaag ka bhang bhosra hora' (general channel)"
+          ],
+          "possibleInterpretation": "The group uses 'catastrophizing' as a way to lower performance expectations and share the emotional weight of exam fear.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Genuine academic frustration and overwhelm."
+          ],
+          "historicalComparison": "Consistent with previous logs regarding exam anxiety on Dec 20-21.",
+          "limitations": "Only digital traces; we cannot measure actual physiological stress."
+        },
+        {
+          "title": "Bot-Human Parasocial Integration",
+          "category": "conversation_intelligence",
+          "targetMember": "Doodle",
+          "observation": "Shobhit and BlackDragonGod treat the bot as a sentient member of the social circle, commanding it to 'stay quiet' or 'get lost' during intense moments.",
+          "pattern": "Doodle is treated as a conversational 'prop' to maintain the group's specific, informal identity.",
+          "evidence": [
+            "BlackDragonGod: 'chup hoja doodle'",
+            "Shobhit: 'Doodle ka working hour 10am se 10pm tak hai'"
+          ],
+          "possibleInterpretation": "The bot's anthropomorphized persona allows the group to offload blame or vent frustration towards a neutral party without causing actual interpersonal conflict.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Users testing bot limitations/customizability."
+          ],
+          "historicalComparison": "Matches earlier instructions where Shobhit attempted to control the bot's tone/responses.",
+          "limitations": "Insufficient data to know if they treat other bots the same way."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Physics syllabus panic",
+          "Doodle bot 'ghosting' vs. programmed hours",
+          "Exam seat planning"
+        ],
+        "insideJokesAndReferences": [
+          "'Aaaahhhhhhhttttttttttt'",
+          "Lassi/Brahmachari references to BlackDragonGod",
+          "Suggestions to 'muh me lele' as an ironic retort"
+        ],
+        "repeatedQuestions": [
+          "Kitna padhoge?",
+          "Stream kyu leave ki?"
+        ],
+        "misunderstandings": [
+          "Misinterpretation of how many students are in exam rows"
+        ]
+      },
+      "limitations": "Voice chat activity is missing; interactions occur solely via text/streaming links, which may leave out nuance in the 'study sessions' they host."
+    },
+    {
+      "id": "rep-1797915551783",
+      "createdAt": "2026-12-22T04:59:11.783Z",
+      "guildId": "1581557736485691435",
+      "guildName": "Study",
+      "modelUsed": "gemini-3.5-flash-lite",
+      "newMessagesCount": 3000,
+      "channelsScanned": [
+        {
+          "channelId": "1581557738113335317",
+          "channelName": "welcome-and-rules",
+          "messageCount": 4
+        },
+        {
+          "channelId": "1583428824383885312",
+          "channelName": "general",
+          "messageCount": 2996
+        }
+      ],
+      "executiveSummary": "During this scan window, the group experienced a strong wave of pre-exam stress, frustration, and burnout, particularly around Class 12 chemistry and physics prep. Shobhit expressed intense anxiety about failing, ultimately deciding to abandon late-night study and sleep, finding shared solidarity in venting with peers like Papa hu Duniya ka (Sugamjeet), Uchiha_Sasuke, Arjun, and BlackDragonGod. Interaction dynamics remained highly informal, characterized by heavy Hinglish slang, playful roasting, and mutual commiseration.",
+      "insights": [
+        {
+          "title": "Exam Burnout and Collective Coping",
+          "category": "psychological_pattern",
+          "targetMember": "Shobhit & Group",
+          "observation": "OBSERVATION: Shobhit and multiple peers expressed severe academic exhaustion, anxiety over failing chemistry, and sudden decisions to quit studying for the night ('Nhi padhna', 'Maa chudaye paper').",
+          "pattern": "PATTERN: Cycle of intense exam panic followed by collaborative venting, slang-heavy resignation, and choosing sleep over late-night prep.",
+          "evidence": [
+            "Shobhit in #general: 'Socha tha 50+ layunga avi lag ra fail hu'",
+            "Arjun in #general: 'Maa chudaye paper... Iski maa ka bhosdaa... Nhi padhna'"
+          ],
+          "possibleInterpretation": "POSSIBLE INTERPRETATION: High-stakes academic pressure leading to acute burnout and psychological relief through shared group venting.",
+          "confidence": "High",
+          "alternativeExplanations": [
+            "Procrastination disguised as burnout",
+            "Exaggerated theatrical expression common among peer groups"
+          ],
+          "historicalComparison": "HISTORICAL COMPARISON: Aligns with prior memory of Shobhit's intense 2-day exam panic cycles leading up to the December 21st chemistry exam.",
+          "limitations": "Voice chat audio content is missing; only text logs are analyzed."
+        }
+      ],
+      "conversationIntelligence": {
+        "ongoingDiscussions": [
+          "Class 12 board exam preparation anxiety",
+          "Chemistry and physics revision progress"
+        ],
+        "insideJokesAndReferences": [
+          "Sugamjeet (Papa hu Duniya ka) getting roasted by Doodle",
+          "Bigg Boss (BB) distractions",
+          "VBT and coordination compound tricks"
+        ],
+        "repeatedQuestions": [
+          "Kya tune syllabus kiya?",
+          "Padhne ka man kyun nahi ho raha?"
+        ],
+        "misunderstandings": []
+      },
+      "limitations": "Scan is restricted to text channels with no visibility into concurrent voice channel discussions where much of the study streaming occurred."
+    }
+  ]
+}
